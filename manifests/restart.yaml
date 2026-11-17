@@ -1,3 +1,2393 @@
 format: yamanifest
 version: 1.0
---- {}
+---
+work/access-om3.cice.r.1959-01-01-00000.nc:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.cice.r.1959-01-01-00000.nc
+  hashes:
+    binhash: c945cd54d363df541e8e53c31794bc4a
+    md5: 7aa10bad7716a1468677373011e788b4
+work/access-om3.cpl.r.1959-01-01-00000.nc:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.cpl.r.1959-01-01-00000.nc
+  hashes:
+    binhash: 07ac95ad9186397c0a106574e46db363
+    md5: c6656fdddca6058fb137e25acf92eee2
+work/access-om3.datm.r.1959-01-01-00000.nc:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.datm.r.1959-01-01-00000.nc
+  hashes:
+    binhash: bd3850138035c5bb127026acc7606ec1
+    md5: a1e3296722dfc0deda624c984214c087
+work/access-om3.drof.r.1959-01-01-00000.nc:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.drof.r.1959-01-01-00000.nc
+  hashes:
+    binhash: 1fa991f7a95488c61064aa9ca3887aa6
+    md5: 698a7d939284f1a9e91123b9b6db9020
+work/access-om3.mom6.r.1959-01-01-00000.nc.0000:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0000
+  hashes:
+    binhash: bbff80ee215194cda175c80225d5a8dd
+    md5: 8fe9098f5456f8b5839748eeebdfc287
+work/access-om3.mom6.r.1959-01-01-00000.nc.0001:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0001
+  hashes:
+    binhash: 3dbb1665f252d344f0f4c9225cec2335
+    md5: da8f55e2ebe071acb19751c53cf2e038
+work/access-om3.mom6.r.1959-01-01-00000.nc.0002:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0002
+  hashes:
+    binhash: 4a4f11eff544b78d30fbe4c1e4558614
+    md5: 4abd30040f0eb0f9c30af9475b97bb12
+work/access-om3.mom6.r.1959-01-01-00000.nc.0003:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0003
+  hashes:
+    binhash: eb30c72470d9ceeff8fcecca8d4fae45
+    md5: 6828b119757878e97c9bf56e20e672af
+work/access-om3.mom6.r.1959-01-01-00000.nc.0004:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0004
+  hashes:
+    binhash: 7b974f7f154bcfc885e5a5f7304f02b7
+    md5: 90e9d6e75219a2a18cfc087dbe296abc
+work/access-om3.mom6.r.1959-01-01-00000.nc.0005:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0005
+  hashes:
+    binhash: d8c287b58d3728fa538d8859b5e79b2b
+    md5: aa2e798f891cc25b2430a3e42d925340
+work/access-om3.mom6.r.1959-01-01-00000.nc.0006:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0006
+  hashes:
+    binhash: 99c1f2dd49736b6296accdd44e8b5914
+    md5: 00676f905c10c3518fce9d6ee10b2aef
+work/access-om3.mom6.r.1959-01-01-00000.nc.0007:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0007
+  hashes:
+    binhash: d08677d3273800cf5fb3cb0d145cccd2
+    md5: b3a78cf09cacedfe5ec7dec4cd1a4a65
+work/access-om3.mom6.r.1959-01-01-00000.nc.0008:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0008
+  hashes:
+    binhash: 1ad2683df47eafda1cdef7b54a966c47
+    md5: 47d2d9d8adc20b74a2303e32ccbe1b91
+work/access-om3.mom6.r.1959-01-01-00000.nc.0009:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0009
+  hashes:
+    binhash: 8da33d710871a2d8f0c2a72b292b1289
+    md5: 06160692398a1c2a989060ba343b2c4f
+work/access-om3.mom6.r.1959-01-01-00000.nc.0010:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0010
+  hashes:
+    binhash: 05dff7f6d88c5ab943ebbfb2373faf82
+    md5: e239e77177aa36c80c7bf097a0094db9
+work/access-om3.mom6.r.1959-01-01-00000.nc.0011:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0011
+  hashes:
+    binhash: fb59346c24445a5b7ed611ab74f40853
+    md5: 34f71103258b7ecc4670a55e8a565afb
+work/access-om3.mom6.r.1959-01-01-00000.nc.0012:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0012
+  hashes:
+    binhash: 9a9332b58212ee7b976374011f164de7
+    md5: eef13dc3b1dfde9dadcbf661ff3ee92f
+work/access-om3.mom6.r.1959-01-01-00000.nc.0013:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0013
+  hashes:
+    binhash: 4f9ce4b75896a8362242b29598725876
+    md5: fa46fc6ebd5ae3c69312178198b6b1c2
+work/access-om3.mom6.r.1959-01-01-00000.nc.0014:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0014
+  hashes:
+    binhash: 33a6fed6be2e9c9ab12da71c67eccfe6
+    md5: a67c05ed6420897d007c85d195714d37
+work/access-om3.mom6.r.1959-01-01-00000.nc.0015:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0015
+  hashes:
+    binhash: 8979258e4d8d1ed576e281b7054e7557
+    md5: 5a4f8c723bfa8091d9f7d48028d4ec7c
+work/access-om3.mom6.r.1959-01-01-00000.nc.0016:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0016
+  hashes:
+    binhash: a72abc5a411328f42e1791946a6178f3
+    md5: 9783747947d480eb1ef4ccda0e53cbe4
+work/access-om3.mom6.r.1959-01-01-00000.nc.0017:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0017
+  hashes:
+    binhash: b4b2381152a12ac73ebdd33c2d81b5b0
+    md5: 8a7e7d1539bc0cdc0cc7c415500551e3
+work/access-om3.mom6.r.1959-01-01-00000.nc.0018:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0018
+  hashes:
+    binhash: a6f06991e300331bc0f77ff99a73a30f
+    md5: 702a2758bdac34ad025e4494ebcd82ce
+work/access-om3.mom6.r.1959-01-01-00000.nc.0019:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0019
+  hashes:
+    binhash: 3cec1d383ca29cc017127e8323e79260
+    md5: 5b37e776437626ca7f60aae7c98de0cf
+work/access-om3.mom6.r.1959-01-01-00000.nc.0020:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0020
+  hashes:
+    binhash: 5ba865021c2123d09985130b3f33fe3d
+    md5: 19dc7cc50bbcb2503ab6113d97c10fab
+work/access-om3.mom6.r.1959-01-01-00000.nc.0021:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0021
+  hashes:
+    binhash: 07c910773bc5c1ceeb7fcb1e36271d54
+    md5: 2eff7b829a544fd515271e7432632906
+work/access-om3.mom6.r.1959-01-01-00000.nc.0022:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0022
+  hashes:
+    binhash: 2bbca9641f763228c13b0a5e94e1e13f
+    md5: eb873e493ff3b940c65131028e0f1427
+work/access-om3.mom6.r.1959-01-01-00000.nc.0023:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0023
+  hashes:
+    binhash: ded92d6b623170e2a5df45d555fa2261
+    md5: a1a4c8d04bc37be0bc0b699ecae3b2d1
+work/access-om3.mom6.r.1959-01-01-00000.nc.0024:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0024
+  hashes:
+    binhash: 2d09e99e04530fbd7645cfd3f3f5bde9
+    md5: 6760560cc5de03f3afb41fca4c783aea
+work/access-om3.mom6.r.1959-01-01-00000.nc.0025:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0025
+  hashes:
+    binhash: 4b32f352f77ce1f07e1631c4eeb85706
+    md5: 730371476ac6205825888f132d6eadc3
+work/access-om3.mom6.r.1959-01-01-00000.nc.0026:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0026
+  hashes:
+    binhash: 09840f594e4d181027fa2eb6825e1680
+    md5: af9391ae86937441ed730c6f35e0ed49
+work/access-om3.mom6.r.1959-01-01-00000.nc.0027:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0027
+  hashes:
+    binhash: b351449d851761ec7c6242e4fb45c815
+    md5: cf4ad739361099ea14cd711d63828ec3
+work/access-om3.mom6.r.1959-01-01-00000.nc.0028:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0028
+  hashes:
+    binhash: ff0f07a33df65bee95fb9483c8eea1fc
+    md5: d7389c79303160aaa61f81dd71dc5e5c
+work/access-om3.mom6.r.1959-01-01-00000.nc.0029:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0029
+  hashes:
+    binhash: 2b8179f6da7171aa0253f891c912e756
+    md5: ceb3a96abc33694fa5957ce073230067
+work/access-om3.mom6.r.1959-01-01-00000.nc.0030:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0030
+  hashes:
+    binhash: b033546c1992951b133c38f42db2684f
+    md5: 2127d780129883e5d5f8f1c84048734a
+work/access-om3.mom6.r.1959-01-01-00000.nc.0031:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0031
+  hashes:
+    binhash: 697ed64411a2c14420e160282085965b
+    md5: 827971cb11eedb78dc6f1309b88d8656
+work/access-om3.mom6.r.1959-01-01-00000.nc.0032:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0032
+  hashes:
+    binhash: 3fb8296a1e5f168c43907d798a52a8a0
+    md5: 64d9f51f9d3d086d1cc7390f6cfb4ccb
+work/access-om3.mom6.r.1959-01-01-00000.nc.0033:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0033
+  hashes:
+    binhash: 9f41309a74afff8a6d0a2a16508803b0
+    md5: 040ca6d09952ad6e2faeff65010412ff
+work/access-om3.mom6.r.1959-01-01-00000.nc.0034:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0034
+  hashes:
+    binhash: 50a497ada5e3651ebd1919b3950c667c
+    md5: daeb1c68d56986acfe798b81d90252ee
+work/access-om3.mom6.r.1959-01-01-00000.nc.0035:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0035
+  hashes:
+    binhash: 8cce0a91c9669d1d9bb6235ea751498b
+    md5: 1173637a88d49f5d08139ccd93eb9f89
+work/access-om3.mom6.r.1959-01-01-00000.nc.0037:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0037
+  hashes:
+    binhash: 2acbef19e4e4f6611e58327fe39a944a
+    md5: da4b5dc9ea5d0b0a99c9359fddef1faa
+work/access-om3.mom6.r.1959-01-01-00000.nc.0038:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0038
+  hashes:
+    binhash: 95f3e22d8a5adc1e6a64c8e5a74202d2
+    md5: 37f775c9da4b3206e9fd4b923a760c33
+work/access-om3.mom6.r.1959-01-01-00000.nc.0039:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0039
+  hashes:
+    binhash: ea016a89df45672d844cb62eb857c0fc
+    md5: f898be7e2f1f88fd459d01df657c1ce5
+work/access-om3.mom6.r.1959-01-01-00000.nc.0040:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0040
+  hashes:
+    binhash: fc15160a33d257f99c6d2c35f5b80dea
+    md5: 891b3ba34342565ad3558d9672acc757
+work/access-om3.mom6.r.1959-01-01-00000.nc.0041:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0041
+  hashes:
+    binhash: 9d6a983829aab2701e8d08707d35f7b2
+    md5: dffc3a87dad701237c2487aebc984ad6
+work/access-om3.mom6.r.1959-01-01-00000.nc.0042:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0042
+  hashes:
+    binhash: d8f04781c3fb6f2231f9f4ec4affcd63
+    md5: 832e6cd7fd8e8abc0b6e5f113eb94186
+work/access-om3.mom6.r.1959-01-01-00000.nc.0043:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0043
+  hashes:
+    binhash: 1cd70e481faa54f775ed9127d23c57ba
+    md5: c84d23309bf583488799879698d05b10
+work/access-om3.mom6.r.1959-01-01-00000.nc.0044:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0044
+  hashes:
+    binhash: 618c1829b04c0058ca0557390b9708f1
+    md5: 8ba982dda08a23a85fa21b2957097917
+work/access-om3.mom6.r.1959-01-01-00000.nc.0045:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0045
+  hashes:
+    binhash: 6e3ef0b31a948c6ce74c3b6d4578695f
+    md5: 788e69a3c3ff958afca2ba1c285225e0
+work/access-om3.mom6.r.1959-01-01-00000.nc.0046:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0046
+  hashes:
+    binhash: 79eb5f04bdddbc59ca03136266c2d6ea
+    md5: 68c9787ef9912faa0218ed41efc956b5
+work/access-om3.mom6.r.1959-01-01-00000.nc.0047:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0047
+  hashes:
+    binhash: 1e165f93b929087682aada86cc702593
+    md5: a870f6b4c645bafd7e2033398825af37
+work/access-om3.mom6.r.1959-01-01-00000.nc.0048:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0048
+  hashes:
+    binhash: 66d074b7a541baa0411f8b7d5ab183aa
+    md5: 394e53387b6ad29eceb21f13c3be7e03
+work/access-om3.mom6.r.1959-01-01-00000.nc.0050:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0050
+  hashes:
+    binhash: a7181380c98f198154cf603630b93682
+    md5: 74dd59ae0d05c38dcf34b33ae4b434fe
+work/access-om3.mom6.r.1959-01-01-00000.nc.0051:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0051
+  hashes:
+    binhash: fb83e809c2c1fb3968237ae07c70a6e5
+    md5: 9e27265e2e9d4398535e3290d78fabbc
+work/access-om3.mom6.r.1959-01-01-00000.nc.0052:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0052
+  hashes:
+    binhash: 2494ae09567c5eac864236b591fc5ff3
+    md5: 200179e948ad3c97bea6a624320613a9
+work/access-om3.mom6.r.1959-01-01-00000.nc.0053:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000.nc.0053
+  hashes:
+    binhash: c9ec1fbfb16762ccc1a56d893f48b953
+    md5: ae27a3e304389d679f38cd8d0a21f346
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0000:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0000
+  hashes:
+    binhash: ab786dc08bd68ca05782e4e36bb65e85
+    md5: b73255c41e0912beb2db285da6a50569
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0001:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0001
+  hashes:
+    binhash: 0e4745dc489b977f79d63f3c8de1e9a8
+    md5: 4abb13bf0c2ed857636dc2d5dc76f54d
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0002:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0002
+  hashes:
+    binhash: 57f893067bf22c91672757428e45ea3f
+    md5: ab5f98b833cae1b496df5803a097c7f1
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0003:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0003
+  hashes:
+    binhash: 906b505b9ae375295baddb825de694e1
+    md5: 62b995405eac6f984543ac61fde0a16c
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0004:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0004
+  hashes:
+    binhash: bd71b5f58514d4ce0c1d05bd14465b17
+    md5: 435894dd90c670e127d783a88fed94d1
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0005:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0005
+  hashes:
+    binhash: c8220ab561f376b5b07c890e23ec84f8
+    md5: 0c7aee65678cb7aa438bcbb1c76957a6
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0006:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0006
+  hashes:
+    binhash: 480967c27af9237bb3da14a6db1852d0
+    md5: c76763c756641f1f80546ce19de90fb3
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0007:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0007
+  hashes:
+    binhash: 77df2c11d574125ed5901dd0cf835c3d
+    md5: 44fae2dc7526aca53a8f7df9a9f3ff4c
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0008:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0008
+  hashes:
+    binhash: 1a924ccc7c27418c20165b9d16dc7878
+    md5: 1ed5e0b14e91f76ed3f329defa3b2b6e
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0009:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0009
+  hashes:
+    binhash: 80eafc6718a25980f7f37098c6c58592
+    md5: 32d492ef7853f71ba624771a54a889c6
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0010:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0010
+  hashes:
+    binhash: dcdfe62e3c9411fbe8f48ed97dd20d7d
+    md5: c5c607bf9811ed62ee473f4234f0da17
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0011:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0011
+  hashes:
+    binhash: 1a80895cd3304e94d72f2e2e3a304681
+    md5: 2bde4968706845b4d8403291879912c6
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0012:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0012
+  hashes:
+    binhash: cd7c436621f0f2d715e0dcade97966fa
+    md5: 84392b89e837a688daab9cb6282dd35c
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0013:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0013
+  hashes:
+    binhash: 5cdac08d0b8a313ce0de78ce8c053835
+    md5: 2ff0b2d045c42eef3c3ad07c07ef6cc8
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0014:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0014
+  hashes:
+    binhash: 4ee5717719ec8b67cf86989f6ba5bb57
+    md5: 7b121f67365cab92315d51dbe4963c87
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0015:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0015
+  hashes:
+    binhash: 5461f4029613e06554784a374c572737
+    md5: a6f7c311ff8edadf567d52c301e1d4b7
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0016:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0016
+  hashes:
+    binhash: 1003037104b32ea2e38b45274f68078b
+    md5: 759bccbb0c2ea3e7353a049e73ae8da6
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0017:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0017
+  hashes:
+    binhash: 53a65c62813a5e993c1228f15bf83761
+    md5: 45a416e555ee1c894e4c75521bd0fd23
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0018:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0018
+  hashes:
+    binhash: 284be0735d00e6ab4132e35475ee2f81
+    md5: 7c3a454a01db977e9a482c6ca7abbdd6
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0019:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0019
+  hashes:
+    binhash: 975903fbdbaf1943b6320e22f00dddcb
+    md5: 082fe7d6199b8fba51d7624271f68e94
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0020:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0020
+  hashes:
+    binhash: 2aaf9d85dda034003face4a8b0f47c64
+    md5: 5060d0f7ef9f25a6ec5bc617c05a3725
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0021:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0021
+  hashes:
+    binhash: 9fec06f2260545ce550c298947f654fd
+    md5: 34210532411c8ef1378c8ec0b63c7ed5
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0022:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0022
+  hashes:
+    binhash: 8874caa8daf7319ca107cdf7b1bc4513
+    md5: 4b6dbec103ebdbb50cf500fc4f7723f5
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0023:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0023
+  hashes:
+    binhash: ffa8b9d8a2a55a0b81476bdb32743109
+    md5: 54c453331c12edfaceef3a55d0ecc1b9
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0024:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0024
+  hashes:
+    binhash: 96c71bf7de4d6e3b4c30eb5f5abf992c
+    md5: b0a5d5ba32f2418c4731c366416ce1da
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0025:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0025
+  hashes:
+    binhash: d4dce38f524c9691a76b6313274d3c81
+    md5: 2eb934880d242d3dbf01cea24ae153e8
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0026:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0026
+  hashes:
+    binhash: e2d0485ea173e230332b74f8009533e8
+    md5: db26d50ff130fc52c84b6357e7878144
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0027:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0027
+  hashes:
+    binhash: 4cf2142fc75d122cb0c7436f02b00a14
+    md5: 06e3359a11eaf968676d79b825feb23a
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0028:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0028
+  hashes:
+    binhash: 0f8e39c6c1fa5239a0af2d9a9ce4c28c
+    md5: 2482ffb2cb3c31fbc5cbf65ae3e6d4c7
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0029:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0029
+  hashes:
+    binhash: e419803f592cadab10b74b5e9d677fc0
+    md5: 17397a4b4036dcb409d54a9ece25f178
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0030:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0030
+  hashes:
+    binhash: 278b1fee6cbb95371fe17fb39281c326
+    md5: 906033bebe3363e123783bc4bc9139bc
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0031:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0031
+  hashes:
+    binhash: 2ace22b37667c6b4fa44251238032861
+    md5: 74f080ee429ad69ec16eb49869284094
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0032:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0032
+  hashes:
+    binhash: 1573371ef328a89913e643e15956fc9d
+    md5: a31c89698cff4f97aeb347d6cc60b845
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0033:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0033
+  hashes:
+    binhash: a2b0126beba4a4be676ec42fbe798488
+    md5: 3354227ec75115ab53d8d795ccacb3f6
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0034:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0034
+  hashes:
+    binhash: 883f3dbf77a7bee558ff30d98d320c1b
+    md5: f9d58c0c8dedc610ecdfd60a98f26d85
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0035:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0035
+  hashes:
+    binhash: 3b60113825a2e2912f8c836221c56873
+    md5: d9fcd20602cad6414170a9f22f223dcd
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0037:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0037
+  hashes:
+    binhash: 71acf14098a87b9ad0467f34007b58c5
+    md5: 455bb42411e7c8ad013d410fb28b5193
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0038:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0038
+  hashes:
+    binhash: ae775c8e7419ac157cd144a6d309e6e5
+    md5: 0c7b5c646e3122fef8c54b4b0f349eea
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0039:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0039
+  hashes:
+    binhash: 3026690a983ec3764fb38a7ae52ce2d8
+    md5: 6fef711014369e27e57d6ce41b634532
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0040:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0040
+  hashes:
+    binhash: a176b5426bfc5c7336339ee9ccd4741a
+    md5: 598bf5f6ad2487023761aad284bbc78f
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0041:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0041
+  hashes:
+    binhash: a15efe10df923096d94a808183dfa706
+    md5: 28ab1d1178f6a45914d9625a404d77b1
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0042:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0042
+  hashes:
+    binhash: 5a5b6d5b2580897a69dc7da2979eaebd
+    md5: 08e93d59d6f34daf11d296a6b47419c0
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0043:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0043
+  hashes:
+    binhash: 46d0ef8fe70c5e56873208f99a5ad7df
+    md5: 048eb448e9a4cb20a9d5770f2aeaaeba
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0044:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0044
+  hashes:
+    binhash: 4b5138a37b6639261c1f5349193158ba
+    md5: 3251e921db7b13e948f9d772ef3fa5f3
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0045:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0045
+  hashes:
+    binhash: 5b05c5c743b09a10a2d28c00bb340e70
+    md5: 97782f6a7d5c46aa7daf7a75f9f54854
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0046:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0046
+  hashes:
+    binhash: 4f21ca02d51fe9a0ec12d2c67b3bcbe7
+    md5: 5dcad0f158b03b6c4e75671672b37fa7
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0047:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0047
+  hashes:
+    binhash: f07e6a4858af5098cbf384f9fc49fbaa
+    md5: 531bf0c480ce14b5b07e919f846d06e0
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0048:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0048
+  hashes:
+    binhash: 1cce7244c86551fc74a294d3ee608998
+    md5: 523c53eeaf7285cc21845fd82b084d2c
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0050:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0050
+  hashes:
+    binhash: fd8b184c04c73c65afe8e03b1421de5a
+    md5: 225d82735dccfdaed906694bf87a9b63
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0051:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0051
+  hashes:
+    binhash: 3a489f80ff17dd667b7f50ee52cd0fb0
+    md5: 7093a1ac5f5fb4ffe9d46347b036760e
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0052:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0052
+  hashes:
+    binhash: d5706d89014e1263ff79c4cd7cb8c0de
+    md5: 6ce253c1b6b466feb8c1741e2f37ccaf
+work/access-om3.mom6.r.1959-01-01-00000_1.nc.0053:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_1.nc.0053
+  hashes:
+    binhash: 0c3c88b4458c5f5fc4dd101944167a23
+    md5: 53faed4cabc02d79426eb7bfc04bdb46
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0000:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0000
+  hashes:
+    binhash: a475840af56ead7603804f188ff3f4a7
+    md5: c3429d2cd9300fa8ca4820c6d213a15b
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0001:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0001
+  hashes:
+    binhash: 4e756a0ce1619726aeb74c5e449ce108
+    md5: 89b5feaae102bb43319cce21973b5a75
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0002:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0002
+  hashes:
+    binhash: 0e23d03a19581dfc23858679d4f321ef
+    md5: b594200ba0fa152ed70d03c6cf8c7ce9
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0003:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0003
+  hashes:
+    binhash: 199fe4e0493ffe0763e4a4918261b880
+    md5: 3f523f2f679ecb1326cd67c101400452
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0004:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0004
+  hashes:
+    binhash: 75c5c1e0e2853cd4dd12c484a2b1476f
+    md5: 8533ffd03164cc82388a6826cbf1ac8b
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0005:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0005
+  hashes:
+    binhash: d9b5437292df9d3a983a02c775995737
+    md5: bb4667c41ffd25874d19214f6b1e335b
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0006:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0006
+  hashes:
+    binhash: 3c11298ce73725ef53e5152a7d0bcc69
+    md5: 83ced6a011e0b2a46614ead95eb01d92
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0007:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0007
+  hashes:
+    binhash: 76ac4662c7e29680ab3522610ddf9ada
+    md5: ffa67144b8403c95f5499ae7d979eac4
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0008:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0008
+  hashes:
+    binhash: 7bae93a4b83f3a871f2a78b5f1ccff43
+    md5: e2645e6661729d5b9049b683eb3a7baf
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0009:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0009
+  hashes:
+    binhash: 4d621ead4daa23fc97f62856179130fb
+    md5: d6080fbfdbbbb01f29e2ee2d04436f0b
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0010:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0010
+  hashes:
+    binhash: 399353987fffb47dc8584e0136ab7eb0
+    md5: e2510c501dae207b17fdda925839042f
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0011:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0011
+  hashes:
+    binhash: ce214732b38482bb5f6eefabff263a63
+    md5: 2845b8d9ff81dc3e0427ab316bf6060e
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0012:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0012
+  hashes:
+    binhash: dde31467f6fac2efbc89f3f161b7a195
+    md5: a891bc201915116f2b2eeb68f77b89da
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0013:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0013
+  hashes:
+    binhash: ecbe02f9cbd6c0b11ac14511203bd7fd
+    md5: c157558284ed545660f0dad28dcf545a
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0014:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0014
+  hashes:
+    binhash: da58770a3ca6cf2269e03647f65e4690
+    md5: be636d495310c0625f328126d4aaf773
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0015:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0015
+  hashes:
+    binhash: ecd282979b28919545a8dea64d697f14
+    md5: 517844aeecb7d8a0616dbe81a40d8369
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0016:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0016
+  hashes:
+    binhash: 75fd9b73a65dc418eece240aaa79b20f
+    md5: 80e8233bc4c0e9d932894d114c854faa
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0017:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0017
+  hashes:
+    binhash: 55df301fd23e908bef7ba9a7bcef8947
+    md5: 2fcda9e2c2ab2673db472d0086dd3b36
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0018:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0018
+  hashes:
+    binhash: d53dd0201e038ef608827e7d3e9548d7
+    md5: 14818e4ec5dec8259e62e00f98d314f0
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0019:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0019
+  hashes:
+    binhash: 3a5ecc8325c72d8a80236694132006c8
+    md5: b2ea71ed3546e2c6b010d5fd6af49435
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0020:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0020
+  hashes:
+    binhash: e3832004f03da376bb94c5d4df0cf367
+    md5: 5a7e1c9ac6da041388202fa45e4a1bf8
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0021:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0021
+  hashes:
+    binhash: e628b2203ce557f7bc42f38f4e82ca7d
+    md5: eccdc005b7740a7e0fe825f249227beb
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0022:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0022
+  hashes:
+    binhash: c6e7d99e6aa74f50d16285a4f985c5b0
+    md5: 3ff00cf1265b3ba063b232c68136a58b
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0023:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0023
+  hashes:
+    binhash: 9ab32745da3e668fd2f5c520881655e9
+    md5: c8a26a87d311b6067e318697a57bf953
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0024:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0024
+  hashes:
+    binhash: 7d1114b72f3d8c513d12cde53abf62de
+    md5: 12d695984f4f4de0bf3c8749210c52cc
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0025:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0025
+  hashes:
+    binhash: 01904954f84a6a5e6e73708713bb62c7
+    md5: 1e36eb769f98077b54af1888aa6bb625
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0026:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0026
+  hashes:
+    binhash: f4db3f44f522ffb83cec0458e357d994
+    md5: aafffa4227d76d65db20572c0ae2a0a1
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0027:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0027
+  hashes:
+    binhash: 7b28cb7d6f948b8480bc7d56170dcf0a
+    md5: e7836f43fe760fc99cbf29b81bc6304f
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0028:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0028
+  hashes:
+    binhash: 2f7e3947edd4c08ce1be4521069793c9
+    md5: b628d08967fc4c2b73fbf02bab0bce05
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0029:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0029
+  hashes:
+    binhash: 1bd85ad07d3ea546c5628371dc4731a8
+    md5: cb510cdbbf5581de77fd54d7b487c0ca
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0030:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0030
+  hashes:
+    binhash: 0439c326ebca27c361318a935ee04f10
+    md5: d895b74d5cbbea14bc1896f79f9cd661
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0031:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0031
+  hashes:
+    binhash: c2e63fab4c35458cd43014c87f9b0a5b
+    md5: 3f0d6cdd7b3fa86e05194d9c2f5eaf5f
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0032:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0032
+  hashes:
+    binhash: da0ae6f0007bfff00608e5104b2ce171
+    md5: d062d104709078c9edb3235646b78c45
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0033:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0033
+  hashes:
+    binhash: 5b2073a93851dfe6dc79c5ff7bd2a5e9
+    md5: b51b16d4032e47cb53f49fb826065a99
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0034:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0034
+  hashes:
+    binhash: bd0dcba63df1317d7ab1c8d5b2950bed
+    md5: 3bd5e2b602b2438276ad037321bcbe0d
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0035:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0035
+  hashes:
+    binhash: 0d0449e28ad597438cd1f2762be65f4c
+    md5: 8a3bdc9d4d3d78feafee797fb88bd865
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0037:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0037
+  hashes:
+    binhash: 09fa78a0680d862e7a4d1b3f5771417f
+    md5: 48a82bac34a9f4cf2c170bf5afba20f0
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0038:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0038
+  hashes:
+    binhash: 37b00810d8abf2ff8b62e0781821c29d
+    md5: f8f0f050b7265be260251b7b1059a505
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0039:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0039
+  hashes:
+    binhash: 9bef22cc12dc2a6a18159c92275b402d
+    md5: 6826c984957db05ecbfe99d5cb8c5d39
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0040:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0040
+  hashes:
+    binhash: 8cbcf679fbc10ef31d9ad7fd5c95b4d7
+    md5: ed709311adb4601aa13efc0db020d5b7
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0041:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0041
+  hashes:
+    binhash: 3804308f5e97c2f19eba84bc40192406
+    md5: b4243ca3d64165d5a05aaea6082a0315
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0042:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0042
+  hashes:
+    binhash: 3a7adb7804e48a6030097a536052dcf3
+    md5: 7e26b4364409f5798e8d8d19098e8034
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0043:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0043
+  hashes:
+    binhash: 5ba7b59e26d8e6d80e8ff58bc050166c
+    md5: a467412896c15e1273e9b4a4ddb7a5ec
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0044:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0044
+  hashes:
+    binhash: 6b61ab7a48bed35cd3ba571e2a33a9df
+    md5: 3b2914dd1302fca1aab56360c8a8cf67
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0045:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0045
+  hashes:
+    binhash: f06af705df8ad795ea9724bc1dd829a6
+    md5: 99abf2802befdafffc3407a10d2a8414
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0046:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0046
+  hashes:
+    binhash: 3c8eb2eacec8e1dee1945fbfd7340edf
+    md5: 3451b3cb0bf1c911b9e6abcc418fc0e8
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0047:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0047
+  hashes:
+    binhash: 1248ba47279623af0227059572866efe
+    md5: ba0e7d61e7056b6ed388660420fbaefb
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0048:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0048
+  hashes:
+    binhash: 0537d43bdf155a02ac600a203e6babef
+    md5: 90f95efb791eb5cc28360eac6e5434f2
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0050:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0050
+  hashes:
+    binhash: 513f087a1577c02196e511bfd6cf3887
+    md5: a1de99b596e8d5ba58e0598501f653af
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0051:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0051
+  hashes:
+    binhash: 07a3e857790952a305c52f2e76c7855c
+    md5: 8909b6f4befdffb1b4f8f3c84325a6f9
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0052:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0052
+  hashes:
+    binhash: feb92c3795fa9d15063f8463cc7752e3
+    md5: cfd5edbf18a490c499c6df59a1c0be1a
+work/access-om3.mom6.r.1959-01-01-00000_2.nc.0053:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_2.nc.0053
+  hashes:
+    binhash: 89cf491213f332d636fda3d9d50892ca
+    md5: 327d0ab8a06ca8385ee4086c92de48a2
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0000:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0000
+  hashes:
+    binhash: 3ec0d98db9cdc6279f308439ad503dcd
+    md5: b018393bfa9b29c8e0a36e38bab47e0b
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0001:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0001
+  hashes:
+    binhash: 706c5be940fdf29555627bb305c729d9
+    md5: 1d61223a6893f96527ea194e9419e05d
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0002:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0002
+  hashes:
+    binhash: c7d0874ed86ce514e81834873e1f5ec8
+    md5: 0eba0dac5f6116fb39ed20d2c6a496cc
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0003:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0003
+  hashes:
+    binhash: 42e0421f777848ec8e44062bd9da56ab
+    md5: 444c1d2c6cf197a6d39527508cf236ca
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0004:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0004
+  hashes:
+    binhash: dea4cba038f82dd15a317d8e7d196a8b
+    md5: e12a5a5af7b5791edbb59496d92df283
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0005:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0005
+  hashes:
+    binhash: b9931139d1d1278314da64a45dc55e47
+    md5: a7eef7722016ae63742c57d0c0a05d0b
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0006:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0006
+  hashes:
+    binhash: a08fa630f47e1cb7c837e7ccc5147f69
+    md5: 6b496f292f546362dec0750668625450
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0007:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0007
+  hashes:
+    binhash: 1895f570677de3494babffdf33dabbe8
+    md5: 5022b2f05979d41603a7996d7e3fd531
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0008:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0008
+  hashes:
+    binhash: f7500e32b93d2e9a75e8c37192a641c5
+    md5: 5cf46fb932ce802e8d1e84f0b1e9c995
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0009:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0009
+  hashes:
+    binhash: 83e49251552bb7c38cd64bcb5e934d10
+    md5: dbbbf0d807f734bac7c104c9c152a039
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0010:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0010
+  hashes:
+    binhash: 0b302a4120027d1f498ffa2bd3047d3f
+    md5: f75df0754b92e345783addbaa6d38105
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0011:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0011
+  hashes:
+    binhash: f20b88b6c244727a5784804b8acc87e6
+    md5: 5dcd9ae5c35f39f5fdeeb612d6db42f5
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0012:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0012
+  hashes:
+    binhash: efe82416d486e05d6f8c561f5c1cfb9d
+    md5: 8f23bab66041f5683599e801e74c9a8d
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0013:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0013
+  hashes:
+    binhash: 65e2cb2b47de112eb6c6be57fe73e83f
+    md5: 452c9c2f998d9a0b2d52f0f2f20ad8a6
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0014:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0014
+  hashes:
+    binhash: 42d509bf1dbbaf724a7a62a5a47de67e
+    md5: 2f2862123c2ef62db28ccf923eff4fb2
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0015:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0015
+  hashes:
+    binhash: a67971ef4004e9123b2fbe21b5edb1ec
+    md5: c14270a838a8d80187272ea97c946545
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0016:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0016
+  hashes:
+    binhash: 03141ec3df5fe70e7c7f3679296ac5f1
+    md5: 80329922f5cd8c84fa08ac41cf3b5610
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0017:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0017
+  hashes:
+    binhash: 898d14a3972b98ec475b2bd41543d7f4
+    md5: 5c0a078ef96ae08095a4e454a3c5fc32
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0018:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0018
+  hashes:
+    binhash: aac716dc3e6edb32087eb3b2252943df
+    md5: 86361e969dc10d6bd1bd4a006c237c3d
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0019:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0019
+  hashes:
+    binhash: d48f53b94488387903dee90b01442224
+    md5: 5e760b011881a53f8cc1031aa33c4d3f
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0020:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0020
+  hashes:
+    binhash: 6aed72501937f94c091a72ac6add82bc
+    md5: f5bd754db4fa6f3abce1a44fc5cb9b13
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0021:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0021
+  hashes:
+    binhash: a15100e5d4e240c3eca9876d8a2532cf
+    md5: 60148b98523dc32a80257216d9ecc6e1
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0022:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0022
+  hashes:
+    binhash: 1eb0f1d9e29355b2e1cb46e60cdc89f4
+    md5: 4343217b3e4f3743175cc31e93c2a52b
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0023:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0023
+  hashes:
+    binhash: fc7c6d5e30cccc9e6c962e86c1f589b7
+    md5: 189f9b55be3b5d863983a0ece8389313
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0024:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0024
+  hashes:
+    binhash: 67d493a9e5696b333fda3d42ccefb543
+    md5: a202cb8ec5ade334b5e5d830b44a7c05
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0025:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0025
+  hashes:
+    binhash: 0dc349ddae750069ecacf4f7b0c2e1b5
+    md5: 397be7cb98e206be6f7bd51acd5cb369
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0026:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0026
+  hashes:
+    binhash: bdbd330402635a4a79349f8a21951a78
+    md5: ddabba43a7cbd565b8a84fe40cb5c7c7
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0027:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0027
+  hashes:
+    binhash: 2c4826c86221f483cc6c89e3ae4334ee
+    md5: 4ec8d7c7d46fc28774fee20290a4b858
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0028:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0028
+  hashes:
+    binhash: 7b29cfeb2a8f73f7ed7d0e2fa5a0cbf6
+    md5: 340f6a1deedd89751dc15375fb5bbd2f
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0029:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0029
+  hashes:
+    binhash: 8a8164da53153d90c27f067f932d5085
+    md5: e70c254d90a3860e8a5d80fb7dc95120
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0030:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0030
+  hashes:
+    binhash: 454e263ff2593745bb96cad084ec972f
+    md5: dd94d8d8c63ae424e39259956075a06f
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0031:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0031
+  hashes:
+    binhash: b1828b84b25499b80e725300ce05fa3d
+    md5: 9a75d414e8104a144d84e289d61fa321
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0032:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0032
+  hashes:
+    binhash: 395b038a8ddcf7c23d634a9f05fa6ed3
+    md5: bc07bc65e12df51e0476393513aab473
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0033:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0033
+  hashes:
+    binhash: c7e21b02df0e24c4ba1e997d863c5525
+    md5: 41ad5177d1824639192e9d7d6d169dd4
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0034:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0034
+  hashes:
+    binhash: 060aacfe34a0f8af6365bcb90df64085
+    md5: 6f193a7afde800510f8c4c12725f4c78
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0035:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0035
+  hashes:
+    binhash: ecc062b5a165ef389f1032392b1ceb57
+    md5: 5cbf6e1de0fd6066be68491ae39b60d0
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0037:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0037
+  hashes:
+    binhash: 94f557f5e4a7f6bfaca57d35aa543cfd
+    md5: 604c731a4b68993eb8c8c6def651c180
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0038:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0038
+  hashes:
+    binhash: a7fb47a3a8738aab95141b7769a47c15
+    md5: 9b1e95b9950b9a0d8be693286dd06abc
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0039:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0039
+  hashes:
+    binhash: 7627b0cfc1b25f564e84e9deec8a2d0f
+    md5: 7f9e45f805eef1855f080758cd6d798e
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0040:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0040
+  hashes:
+    binhash: 4cf2e94ecf4636d1a3d60485c8390650
+    md5: 55cc64bd5a01f5a45cc5a60b653b40da
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0041:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0041
+  hashes:
+    binhash: 6a1e1b00a86a7bab659e101732ff25d5
+    md5: fc87711bd820d3073bf3cf3acb7267c4
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0042:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0042
+  hashes:
+    binhash: e767da456fbad41f66ee1514745b28c9
+    md5: 17654ef11726f91e0aab9d478ccfdcc5
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0043:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0043
+  hashes:
+    binhash: 38f497bf8873e3631503ecf7fb071ab3
+    md5: 1d5a323415c17e6e3bc81013a2782e84
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0044:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0044
+  hashes:
+    binhash: 6d18141158ad149623c2b5475c056a60
+    md5: 8345f2fb210a61f772db932ea82a67fb
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0045:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0045
+  hashes:
+    binhash: 0fc7ca42240eb07a07da51f642d15677
+    md5: 9c4c39c97c70ad35248a9a04d32415a1
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0046:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0046
+  hashes:
+    binhash: 63204d778cc5cad1bfc13f7264e11d83
+    md5: 941b6f00f89ca77e5ebad71e2d05aa5d
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0047:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0047
+  hashes:
+    binhash: 1f58164a151eb1a7bd67e17bd05b3534
+    md5: f9a9196c4823b2a6e730a3dcc7e8b9c7
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0048:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0048
+  hashes:
+    binhash: eee8b460343c5512be1caa4db6962364
+    md5: 5c3810983a2b4877e38e07803ff43ce3
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0050:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0050
+  hashes:
+    binhash: 4a3d24a5dbf1989958757da465159e4d
+    md5: e60feb8f000180fad2f3caf7a5686878
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0051:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0051
+  hashes:
+    binhash: f2e5fc8e1c2c4a2b9c7bafb084fc4cbc
+    md5: 8f2379ef64462f1bce9a6d77fe9c4f69
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0052:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0052
+  hashes:
+    binhash: 7a204e4782925480139157f710302a2d
+    md5: f6db29d5b1134712e34d9a6638c437c9
+work/access-om3.mom6.r.1959-01-01-00000_3.nc.0053:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_3.nc.0053
+  hashes:
+    binhash: 8f9a9ecb65b25e3bb3c88eb7bd817a51
+    md5: e9712624153dc2c0b9bee55be8a704c2
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0000:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0000
+  hashes:
+    binhash: 67c77e2c39d426eb8cf6f92d82b63c6d
+    md5: a53f969fcf2b9dfb88be2e628d5041ba
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0001:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0001
+  hashes:
+    binhash: 5aefa2dab7ff333f76d9ba9aae4bc887
+    md5: 9428b12808888b115f916aba801ff240
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0002:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0002
+  hashes:
+    binhash: ecb00e6ad5138a95d586673587c887cb
+    md5: 2c83db1c0a76c5f9073f0aa084e4edb9
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0003:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0003
+  hashes:
+    binhash: 61ca3c03f1a9cb6d26c02fe52e2d8542
+    md5: db70858639a0eb23d0a7f1e02447326c
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0004:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0004
+  hashes:
+    binhash: 604dc61d12b0b97fa8c95f21d6a60415
+    md5: f0d043d899440e72e57ca59c9b29529b
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0005:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0005
+  hashes:
+    binhash: e4625ea04b6c4ccf9d415751c279ca42
+    md5: d133c92f306ddf1a5f32b0d9a26c60f5
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0006:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0006
+  hashes:
+    binhash: 775dad5c1e606561bd14648ae3df2ea4
+    md5: 12bb9405e087271178fa66782f0771ac
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0007:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0007
+  hashes:
+    binhash: d5a73ab432d268e5b787de899e129d7a
+    md5: 4024ee891ea6a8e40941a61f1cfe3a47
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0008:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0008
+  hashes:
+    binhash: 4ead35a67ea5698b344ad36d079b49b2
+    md5: 298f6dd02eac727a8fab3821874e4fb6
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0009:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0009
+  hashes:
+    binhash: a3d5d2157ba404e4a29453e525d99758
+    md5: 99eec456bbd63506ab813f46f931f273
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0010:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0010
+  hashes:
+    binhash: 105802f145d0f5d0691c12329464c18a
+    md5: 319ce88e4bb1b326fb54f7307fc75d48
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0011:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0011
+  hashes:
+    binhash: ea5ed58e01c40803213ba0e6e1802552
+    md5: e8db02159c3d1cee5ba08ce2bd5ef59f
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0012:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0012
+  hashes:
+    binhash: f95ae049bb01f30fc5a3e0fb8da2b1a0
+    md5: ab6025fb1f42fe63fa5138156e56d8a0
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0013:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0013
+  hashes:
+    binhash: 71680f4a1d91822209717e9250ce9257
+    md5: d9405c061652d687bbe72e5c16c38768
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0014:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0014
+  hashes:
+    binhash: 4201ab9cb19c6d3c82697b252da05215
+    md5: 485df8a9524693153dc9e69e1a9b5ba2
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0015:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0015
+  hashes:
+    binhash: 3e015250e428c0e7daa88eff89536138
+    md5: 8f0d04084f8b1995b947d7ee94721a6e
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0016:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0016
+  hashes:
+    binhash: 33e2394b21fd2d096164cb77e80023d1
+    md5: 90940582977db5ad03cd1de424af55a0
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0017:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0017
+  hashes:
+    binhash: 3b7c900193c1bcf17b852f3995ddeb4c
+    md5: 01a5cd85a05891346c429aac917a6918
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0018:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0018
+  hashes:
+    binhash: c575bf893ca7fcd385589fbf3d8d2aea
+    md5: ef28da6945f15ef48aa5b14a87ffa2e2
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0019:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0019
+  hashes:
+    binhash: dc8df837c24a0d479bed77afafb0385a
+    md5: 9333b04a7bfcf9e99181bf61a2a52df8
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0020:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0020
+  hashes:
+    binhash: a4e2e9b84545627716192ac18fccc01e
+    md5: f11d66e39d1838a6b02d8a9e31f27039
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0021:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0021
+  hashes:
+    binhash: 807d83d8eae6d9d9fe8bde8108a8daa6
+    md5: a20fc43b0d9446c353b3c0e93adb5a1a
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0022:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0022
+  hashes:
+    binhash: 1ab42da605e61d1ca3ad719c5a712629
+    md5: 425f5ca40c2fe948a2b95f44958b316e
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0023:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0023
+  hashes:
+    binhash: e957973de49f408a1a45ec1b5c630329
+    md5: 1a85aa575b40f804fa6ee68bce16f409
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0024:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0024
+  hashes:
+    binhash: 1888781c2022e459a5e02f3230597bd2
+    md5: 46ef0b0adf6d8f79282cd5b9f15491db
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0025:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0025
+  hashes:
+    binhash: 1f6ce2319baf2bc893ff21cd0137fe19
+    md5: 1ba0a476caac33c6c2a6614321b217fc
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0026:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0026
+  hashes:
+    binhash: 127367cce4cf4db28665d8addcb8faa8
+    md5: 9d26b3629b0eed98bc303b8a1ce2894e
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0027:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0027
+  hashes:
+    binhash: aeeef09c58de0dba55a97bfa1c6698ce
+    md5: dea887522994e4b071b6756a300faaec
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0028:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0028
+  hashes:
+    binhash: 68af28cfe12b41db57543d29629803d2
+    md5: 02bf769d873159a81763f5e15a66abdd
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0029:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0029
+  hashes:
+    binhash: bc748e07ad7df5d3b019addfd9ae9364
+    md5: 3b5d5e51496b2987e39ac4a17191ca1f
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0030:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0030
+  hashes:
+    binhash: 6ea919a918675dc876b9ad48882f4caf
+    md5: 3ad9e750bba887421c3f0b4aff044a1c
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0031:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0031
+  hashes:
+    binhash: 52e03ff6082cb00618ee6bac2b6e2f71
+    md5: 420404c2537d34b586ebba4161c433ae
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0032:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0032
+  hashes:
+    binhash: c2a09caf0a91e56fe9edfe95c46cc175
+    md5: 0ea134d52dbef2559c1d4c5b2b371560
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0033:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0033
+  hashes:
+    binhash: 4092c52a2fa1b4bcb53756cb80c18b4a
+    md5: cf9320e45d3f96d3f4d95a408a786792
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0034:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0034
+  hashes:
+    binhash: a0b06272f7d5e6cb623f38e899d32c0e
+    md5: b188fb9a3b1cd25f1664a6cd546f8011
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0035:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0035
+  hashes:
+    binhash: b873268f421c3a09ca138e242520e289
+    md5: bb11daff54200581365f40b5528e3319
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0037:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0037
+  hashes:
+    binhash: 4fcb4b703b88f112af3118245cc4b52a
+    md5: 90a90871bee1d2a8377819657e2c202b
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0038:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0038
+  hashes:
+    binhash: c0a2b14c6f462165101b7d12b121a13d
+    md5: bdf42f6cdb4efbfdc323e2b9d29ec527
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0039:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0039
+  hashes:
+    binhash: 4bfa4b1577ca2c74916f151c809bad74
+    md5: 45169c7e3309b2dc8b00b7c3318f267d
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0040:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0040
+  hashes:
+    binhash: 248cd9fbc4f3c7e821cea7bb51df4a92
+    md5: f3bff8fc95908f0531ffaea4e5c9c91b
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0041:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0041
+  hashes:
+    binhash: d129132ac16cb41f7acb735f6a9aa061
+    md5: 12b09847d854e97d81704ae29cf843d0
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0042:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0042
+  hashes:
+    binhash: 3790568523f7b2315a986a3f52b7f879
+    md5: 3bd0c9ecede39a52333b30228ba21235
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0043:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0043
+  hashes:
+    binhash: cbafe9d105e3049fbcb04976137a8bbf
+    md5: ea08a2e531f62c145953ff200b76cb2b
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0044:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0044
+  hashes:
+    binhash: 8c3c27a266eca182aa6df4d5d6becd2b
+    md5: 2c766c90d12e43be6930f14b38a66504
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0045:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0045
+  hashes:
+    binhash: 4100143025485a65eebdf9a6703d6f7c
+    md5: cb9e9275108ff5e9f114c8386ec7a2ee
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0046:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0046
+  hashes:
+    binhash: 4edf7175d0e4bc3158c7cada31f19e9d
+    md5: 46de0b408e2df3a82d363e20eb90d67a
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0047:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0047
+  hashes:
+    binhash: e8e4daaa0f649d91714cfd360b245600
+    md5: 0de5b2416b12123cd1130fec17dce21f
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0048:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0048
+  hashes:
+    binhash: ef48ab52304bfd0971b4aaa891f02ec5
+    md5: 4acc307adea1db12b484171236e47cab
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0050:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0050
+  hashes:
+    binhash: 8e7f33e4dbf5192a25639a5c302c9182
+    md5: a7c8c5fd0a4a4641343012432a62ff0f
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0051:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0051
+  hashes:
+    binhash: f66a4b22eace27b0a5a00dafa6b125da
+    md5: b69bc3428fff7c451c14b02fed5c3ebd
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0052:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0052
+  hashes:
+    binhash: e0926cec0529899a473771fc1d72ed56
+    md5: ccf9da2a730d4c0dbef21cb27ec7f1dd
+work/access-om3.mom6.r.1959-01-01-00000_4.nc.0053:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_4.nc.0053
+  hashes:
+    binhash: 192ca6f6040191020007411702ceeddc
+    md5: 3c241e6eb938e28dd81963238667a6b4
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0000:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0000
+  hashes:
+    binhash: 4b75d1fd73eab2af318cafab4254204d
+    md5: c431a8b7281ae93e461f156e3766b93e
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0001:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0001
+  hashes:
+    binhash: ebb3b3160fd791c8e214ea47baf1904c
+    md5: cb5cbe226d52a926152ce19f13533da1
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0002:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0002
+  hashes:
+    binhash: 11e1d09765998c57ada7765c846f9924
+    md5: f06a865021ba9611960d37a6d4996228
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0003:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0003
+  hashes:
+    binhash: 2019338872cb0f5782d3a62a72a82812
+    md5: a8edb1fb4f557c3fcb308feb1240f577
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0004:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0004
+  hashes:
+    binhash: 045ab6f77cfc9fa06e650d6e5921a59e
+    md5: 8b090ec2cdde15d5f45f467e6c49cbfb
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0005:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0005
+  hashes:
+    binhash: a264f23e98182377d4e240846308d03b
+    md5: 1e025c364cdf123afcb2c31933e57448
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0006:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0006
+  hashes:
+    binhash: 546b92ae534c8a7dcb9b24db773086ad
+    md5: 162fbb813f04e25e459685497c705bfe
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0007:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0007
+  hashes:
+    binhash: 7d83fae4fac846431613d9ba3d5d3f32
+    md5: 0f8202f18e97ef3857544d98277a205b
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0008:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0008
+  hashes:
+    binhash: b33bc20c3374e4d3246d3a7fa1418d84
+    md5: 29892bf6533710fd7ecc115ba87d0e53
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0009:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0009
+  hashes:
+    binhash: 805e3f3c9db8ee4895ad75588d5135d1
+    md5: 4587bfb9ff352d7f9121146cdc74cf1a
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0010:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0010
+  hashes:
+    binhash: d815819a2c46003a3a7dba6b060d07bf
+    md5: c7d408442890c4fcecd0881fb8c8dfbd
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0011:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0011
+  hashes:
+    binhash: 5f965eca35a76b12877c43a66d885088
+    md5: 9a826b5ebfbc20907d49216650921a6c
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0012:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0012
+  hashes:
+    binhash: 23a921572ec8eda8216d41e10976d0a2
+    md5: bfe539ecad8f3bde34f81678c8aa7c37
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0013:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0013
+  hashes:
+    binhash: da4a17a415d1caf07deabf47b32d638b
+    md5: ba4b612c1c3c918ff59411e0e509963a
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0014:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0014
+  hashes:
+    binhash: e891e034538221f1cd87da2f5901a370
+    md5: a87a3b2c03f001cafd96a44e5476a40f
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0015:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0015
+  hashes:
+    binhash: a209d5e9362540c34020812e19343f5d
+    md5: c604a52719e96b3addb139a27002e86e
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0016:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0016
+  hashes:
+    binhash: 9344252b4e13c5ddecd02c13a2a2a4ee
+    md5: 244f4d78f6f0d9d7ce41f78659c16ee9
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0017:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0017
+  hashes:
+    binhash: fe9b6548c065c9dbf4a3c22684de3191
+    md5: 9323761cf512c05c6729f6849d770d2e
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0018:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0018
+  hashes:
+    binhash: e7673b1d0fa6cef1154a64e48083950e
+    md5: 6f148e8dffa75e7129a26c7f31f8ee0d
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0019:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0019
+  hashes:
+    binhash: e1c7e2960fccd39ff756bd5d794b5e3e
+    md5: a71bc44aef66119274996eb6cb55c7cb
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0020:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0020
+  hashes:
+    binhash: 596e0dee29f8f8709bad8080ab8da498
+    md5: adc2938ff36f9deaa5ef3f6f9fbf68f9
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0021:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0021
+  hashes:
+    binhash: 60981b9676ce10f146fc67729e05a0b9
+    md5: 36425cd79bb34741e33e3ec1d3d99214
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0022:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0022
+  hashes:
+    binhash: 4b7ee6a80ae5e79e53ecea49381f5c2b
+    md5: 66156464a0b13954d5a37927909522cf
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0023:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0023
+  hashes:
+    binhash: 416f538f2a435eac85655268b334f60f
+    md5: 513ee6dc27cc4f3e1ab8ec4c2a2e7831
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0024:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0024
+  hashes:
+    binhash: 9f1c8669a378db2629e37c92fe339e10
+    md5: 5231a98f0df538ed2241c1cd21554c87
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0025:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0025
+  hashes:
+    binhash: 2cd5780ad45f9534feab2d5459137bb2
+    md5: cb89641d0418570f2d3490b67994c0a7
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0026:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0026
+  hashes:
+    binhash: 34261462a3e7fc3ed8458ea1dfea47d4
+    md5: 30336045d13ba1a9f0c86f9fd943a5fb
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0027:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0027
+  hashes:
+    binhash: 0cb0bae0e4aa4a1709db26e91af585aa
+    md5: 9b5cf5f844d6af56597a1a0d6c63441d
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0028:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0028
+  hashes:
+    binhash: 60af20da1377e391e57db84c02c3523b
+    md5: e9fd26106530caafc99a851f07e48d1e
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0029:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0029
+  hashes:
+    binhash: 7dd0a380b40924648f48d42c9f498821
+    md5: 27e301d7c5383aac1f25596a50107eed
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0030:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0030
+  hashes:
+    binhash: d14bc4446c37eefcbc2298b749a33b8a
+    md5: 2f020ccc7c022c526ab55409815cb594
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0031:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0031
+  hashes:
+    binhash: 583e93acb1da861ec62f1272b612e1d3
+    md5: 9d5a5c01f60b63332793f7f88bf73535
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0032:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0032
+  hashes:
+    binhash: 8cf7937136623400bc5e65a2e2ca215f
+    md5: 6097133314a494c73744f2cc81ee031a
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0033:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0033
+  hashes:
+    binhash: 247e996f41949e5eaf61f37552e1e929
+    md5: 5771e1be6a636a94c1bbfb8e41cc721a
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0034:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0034
+  hashes:
+    binhash: 7863f83922d0d6f3111636cfc3d3d44e
+    md5: 4f8de6ae9738b9f9d3d9ec3929aea6eb
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0035:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0035
+  hashes:
+    binhash: 408ae0cc7f2c990dc8bce4cfba5d1ce5
+    md5: a7b9cd3571bca98ce998f2040f70b004
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0037:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0037
+  hashes:
+    binhash: 6131d1045413b9e36a45ed7e7d53e93d
+    md5: 602805409d1646384356abdbd99eec8d
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0038:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0038
+  hashes:
+    binhash: e5e8bdba9aabbb658b12dbf8388fd8f1
+    md5: 34521c6e2f5890bfd4a9ceb8fd02b189
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0039:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0039
+  hashes:
+    binhash: 0fad36eec29ecfcf778170038e0efa19
+    md5: b84247c02b9e6f23ee802cc5102a1522
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0040:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0040
+  hashes:
+    binhash: e82dd61f7019903ab983b1534c3fe4a4
+    md5: 4ca1050c5ab973dbc0e1945c12148d4f
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0041:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0041
+  hashes:
+    binhash: a06ffaf9eb49d48316c4aed7062ef4aa
+    md5: afa740394adbc4ff9c2fef6036bd66a9
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0042:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0042
+  hashes:
+    binhash: 0f6a09884ae1083a0f0652335da32009
+    md5: 1ff5a4516d7768dc5d1b65b1d4b44101
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0043:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0043
+  hashes:
+    binhash: d46639d74671644643b3fb49a5ed5ce3
+    md5: 7da0d49d18c092eb3289eac29df07939
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0044:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0044
+  hashes:
+    binhash: 3d0ea4c51ee9ac56fd66b18af8565d76
+    md5: 7c25a3c30d7273a95758c1c21809e805
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0045:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0045
+  hashes:
+    binhash: 9ca51e482af132f60af957d55bb6321c
+    md5: 7202d61d8f1247c3937a44cd02800b3a
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0046:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0046
+  hashes:
+    binhash: 1e0cb4a279ee8d021cfc975c8e883fe5
+    md5: 22be0bf9632cfbdf5e4dc63d647cc83c
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0047:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0047
+  hashes:
+    binhash: 89116dfa3465f468ebdf4d84ce2aafaa
+    md5: 59e6e50dbd8f9cc355e1bb96a79d6e45
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0048:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0048
+  hashes:
+    binhash: 1b4b524f02eb31e4123aa74f7465722f
+    md5: 0854369d40629eafdacc4312336fb422
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0050:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0050
+  hashes:
+    binhash: dcf4d6589028a6bae95dee8280d3a838
+    md5: ffc2b2d196ba5e5c8f05eb443db1a7b2
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0051:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0051
+  hashes:
+    binhash: c5ce7354fe8038c466435cf52538bc64
+    md5: 83a1098427055ae48d4458e67c67e3c1
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0052:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0052
+  hashes:
+    binhash: 50f621eedc10243d484a61aba26dab85
+    md5: 23bc4bcd0d9cd57882ae6564b43c69dc
+work/access-om3.mom6.r.1959-01-01-00000_5.nc.0053:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_5.nc.0053
+  hashes:
+    binhash: b0e116467d7f45ad90c051ffcb3ca6ca
+    md5: bf766af7bfbd0474baa9f2474b44d6a5
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0000:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0000
+  hashes:
+    binhash: 1e03af572938f0b6e7eaf80de1c5be52
+    md5: 299b51b6cc8a5c302f005db82c8af789
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0001:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0001
+  hashes:
+    binhash: 38de530782eb100c69ecb82d44381793
+    md5: f9873e729b6ebaed76a787e4dd35d638
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0002:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0002
+  hashes:
+    binhash: 67d94e364cc6ac1f4d56ac4bedf6233c
+    md5: baa669ceb08f7c672358d6dc70ceecfb
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0003:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0003
+  hashes:
+    binhash: 3df0573b61fc12fadba8e3cd46387b06
+    md5: 4f597d9bd79deed7f40ce9d30b78a8e0
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0004:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0004
+  hashes:
+    binhash: 7997a13e77fec8db10c865b7db7129a0
+    md5: 61bef3ca6902c921a0b3fa26cc53d4f8
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0005:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0005
+  hashes:
+    binhash: 8e3737f8572901d7e25be96c3e704f18
+    md5: fb510d0b44a6282bdbd0972a9bc6d591
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0006:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0006
+  hashes:
+    binhash: dd632622733de4b740e00d1a94865b8c
+    md5: 95a31bb26c1ec9cb1ae2736dbf7123dd
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0007:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0007
+  hashes:
+    binhash: 7eb890a3c9da77a2ec455d30231f9719
+    md5: a18ccd09f40324aae01786911f161b12
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0008:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0008
+  hashes:
+    binhash: b39e018d0b5ded317b0e046ebf925e05
+    md5: b8bdbe364d25ebdd872a22253ea5dc85
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0009:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0009
+  hashes:
+    binhash: d420aa9cf17491a103dc5c1aef2156b3
+    md5: 0051c301038114d24bc87d2fcbe6ee3a
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0010:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0010
+  hashes:
+    binhash: 2c891c5d82917a485eb4bdbc97a107ee
+    md5: 08b748f672c28517036cc54c04fd5c1e
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0011:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0011
+  hashes:
+    binhash: 545726c8583630337cbf1df7cbd492c9
+    md5: d4c8b4ebe8e0fd877b79e73f24d704c1
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0012:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0012
+  hashes:
+    binhash: e8d4608411f8eddce280e8faf091b322
+    md5: 2922188e80bd7cdfe0cfbb1f26c0c882
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0013:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0013
+  hashes:
+    binhash: a5f6903efaf372dbe67cb949799c0510
+    md5: a0c600cb1808c819232d4eeaa10e90c3
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0014:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0014
+  hashes:
+    binhash: 9c7e1d0a2f67d077a61cdcf146adb53d
+    md5: 90983f9f0116e82ec0a5452e02722dbd
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0015:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0015
+  hashes:
+    binhash: f4c0a98b1aabada65ef014f88a816496
+    md5: 7b2184ba067399b42a171848d189e446
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0016:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0016
+  hashes:
+    binhash: e44d1bce05086f3a983e2a3f0a853f99
+    md5: a783ef74d7d7ca5803942b3e9f84bb86
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0017:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0017
+  hashes:
+    binhash: 406b065c525a209a5487525b9828ac1b
+    md5: 3088abf754aa8c68af44c24676cb0547
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0018:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0018
+  hashes:
+    binhash: b5e25dd3acdd4458d5fea443085341ac
+    md5: 9350922486f7a844c030b0c14c60d0ce
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0019:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0019
+  hashes:
+    binhash: f67c3c43f56414e2bad1765473c18ae3
+    md5: 9408571a07340b88735796905268586c
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0020:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0020
+  hashes:
+    binhash: 409fd4f9690553030289c218fa7777b9
+    md5: e4779f2973854d5d03f58b0a1d9133d4
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0021:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0021
+  hashes:
+    binhash: 47bd34e8c7d29a4722407e88e32e960c
+    md5: 98732cdb2367655a3ce373069d239e79
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0022:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0022
+  hashes:
+    binhash: 550bad051506b5aed9bb8566d9b94f37
+    md5: 7d5618452ac0efa35a9481c8925d1b4a
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0023:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0023
+  hashes:
+    binhash: 43d60ea1743f9e50e4699e6c79dbd411
+    md5: affceb231946e1269188bf274f706d30
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0024:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0024
+  hashes:
+    binhash: c80ea94ae8b788fab543dde423f254a3
+    md5: c239400213d843a72b4d73f15e8e188b
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0025:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0025
+  hashes:
+    binhash: 8fb0b400278d98df0b1298cad0397f32
+    md5: d73ead3017490bb83faa505e76e80279
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0026:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0026
+  hashes:
+    binhash: 92250e9af3cad3c0340aeb43cf2a3026
+    md5: 1438c302392035babb8cc7dd2436dfe6
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0027:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0027
+  hashes:
+    binhash: 33a602d06b24c083ed6449c006ae9761
+    md5: 0a66aa8cba4ad72c34ee27cd1287c7d1
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0028:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0028
+  hashes:
+    binhash: 6d75e76fc95876d3b369491ed81047cd
+    md5: 6823e552fffde654a170dce936aec5c0
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0029:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0029
+  hashes:
+    binhash: 632b067fd51123febea6a65e68ef1ace
+    md5: c98e70934d04c65e4f2dd7eb7bfddef0
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0030:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0030
+  hashes:
+    binhash: 5e8b92cf1778c4b905180a24a6e79fc8
+    md5: 49e79a95095b1243c9c7c269122229e6
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0031:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0031
+  hashes:
+    binhash: a22fe3ac596b6b46081d3c92c3bd9064
+    md5: a1d94dbfa5eb0aa72e9f58fc0a52e4c4
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0032:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0032
+  hashes:
+    binhash: 01e7edc459bd238f57f3299e2de7c6b1
+    md5: e4b663dcc2c00613546316643595e8a9
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0033:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0033
+  hashes:
+    binhash: ceb5ecbbb47f7a9785c99509ba48a613
+    md5: 6fd5a5bfc88fb684ebf30486932c1c7c
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0034:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0034
+  hashes:
+    binhash: 210c00e92552198b4e082a2fe96af9d3
+    md5: 95c8b7bbbd08a7605462c077474ba3d5
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0035:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0035
+  hashes:
+    binhash: 3b8e544802beb10d00f82b9cb770202b
+    md5: 948d602220c28687ce14e93031fe21fc
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0037:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0037
+  hashes:
+    binhash: 16154825abd69b76884a05a2c0d12efe
+    md5: ee174fed45d6ebe078180b451fbae178
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0038:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0038
+  hashes:
+    binhash: cd8d7123405eada489f50872d790c3e2
+    md5: e2619f1195f434da68a71c10feb9a5bb
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0039:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0039
+  hashes:
+    binhash: 9e12826addff2d385bbec7d94023319e
+    md5: b56cd6a884bf153e3f4dec9f0af33a8f
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0040:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0040
+  hashes:
+    binhash: 70f82222ae631fcc450ea7345804d691
+    md5: b478c06923401b5472df74ab9a467a25
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0041:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0041
+  hashes:
+    binhash: ba5c0283a102e491056680f053155932
+    md5: ca8587dda5f8b490f4bd13bf109e38a4
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0042:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0042
+  hashes:
+    binhash: 2b5dc8a0d39318f7e7d28af8c63eb736
+    md5: 0cd2b08462f79c044881dbb591caa253
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0043:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0043
+  hashes:
+    binhash: bbbbe5f590262336a94225647f944523
+    md5: 063e01734689e00f6144e7ce4483e218
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0044:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0044
+  hashes:
+    binhash: e11182c1e80a5e718992d5e7cbebd1db
+    md5: c0122dbc194505b1abbf1fbb5d7262b8
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0045:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0045
+  hashes:
+    binhash: e1ffdddc2728f0edf9495fda0d0bc0e2
+    md5: 76829d6aece9f28d73013ffbe0478b98
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0046:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0046
+  hashes:
+    binhash: fba11cc0ae61a92d3647007a1a40b68b
+    md5: 33a3d366ea1f79bcc613c5409f3ab024
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0047:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0047
+  hashes:
+    binhash: 33d74914941b3406dfbf2e09624523bb
+    md5: 22f548a8fa63b1a831ce845602e8ff1c
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0048:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0048
+  hashes:
+    binhash: 7dff2b67edbebd140a909553724e1362
+    md5: e111933171ae7cf9e0863d0a4d7b72a0
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0050:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0050
+  hashes:
+    binhash: 02adbb4c7a00821f989b312bfd9ec239
+    md5: e15fca096c79f350abc0099b6794ea76
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0051:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0051
+  hashes:
+    binhash: f88802a3af22b21b6c00101c9e67f850
+    md5: 2bf3f14b33259752271922f2927f45d4
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0052:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0052
+  hashes:
+    binhash: b8bd86aabf656ada02fc2972ca6fe10e
+    md5: f8a3c4862735b9292376d8d82a74e620
+work/access-om3.mom6.r.1959-01-01-00000_6.nc.0053:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_6.nc.0053
+  hashes:
+    binhash: 53a182a41cceb94e8e0154d3fdd0e031
+    md5: 557061831adbc32302eb3fddeda7e8b1
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0000:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0000
+  hashes:
+    binhash: e8f928bc652b7c77125f8e23ea13291a
+    md5: f97002ac37b7170d94e96622b7600fae
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0001:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0001
+  hashes:
+    binhash: ae564579c07d2513d5ea8dd0fd71798f
+    md5: 54830690b7a759d6ce5e4fba916e26ba
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0002:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0002
+  hashes:
+    binhash: 93be5b3bb9233f9bb34166220cb20a5c
+    md5: a8463c85f0a2ddb278a4a75f1f54983e
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0003:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0003
+  hashes:
+    binhash: 0d9165e6e56dc356f47aa12c2d9c89ef
+    md5: dcf860d20caa06ca76bc02709597621d
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0004:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0004
+  hashes:
+    binhash: ccd4913744ef511e8eb3bc50ce4a06b4
+    md5: 72cf833a11c2010021ca688cf91226d5
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0005:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0005
+  hashes:
+    binhash: 7125163acd4b6d376661a1abd3645388
+    md5: a4b3f5876d3f60298e2e5ba11bd0c151
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0006:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0006
+  hashes:
+    binhash: a4e94693968f3b7eaeae1438ea6f0b2a
+    md5: 0c1563bfbb33968b5a95397a8b699078
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0007:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0007
+  hashes:
+    binhash: a54476976429fdf12ae9500dbb8a9949
+    md5: 8d48765777e37c754e7b600a82044f46
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0008:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0008
+  hashes:
+    binhash: 5a86a87f86022c8c4b4ea912ccde204e
+    md5: 9840432836802430b4e10e88c5e6fc32
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0009:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0009
+  hashes:
+    binhash: 70e83a94b36acfea841c9a9224fcc447
+    md5: 09a01dd749d9c89dae56bca126bdb514
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0010:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0010
+  hashes:
+    binhash: 55142ba6553b5dec92cf856729b7e663
+    md5: eb3abd26bb6883115cec9ce8c3243088
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0011:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0011
+  hashes:
+    binhash: a8089f6e04ff4df07d6be9e56ef8d9ea
+    md5: 4323f228c4804dc7c91eaa8db499b71e
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0012:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0012
+  hashes:
+    binhash: 1dbe5964be699f500e7a96d8e6c2a831
+    md5: 139875f6291775381c11298d526b0e88
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0013:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0013
+  hashes:
+    binhash: 8d6053f82b556db9372401fc66f22916
+    md5: 2a30dea1033915399a8e2224ce157309
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0014:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0014
+  hashes:
+    binhash: 89990d87f6e830fd595ed3c031e5bf7d
+    md5: 9fe60d74214cc773f6afdf0553462aed
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0015:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0015
+  hashes:
+    binhash: d6c94f40fabb2d0b6c30ca83e8ecebd7
+    md5: 904bd017fd8155a1babb2f34735cf7f1
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0016:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0016
+  hashes:
+    binhash: db6026257a4e8a109286d96366199d03
+    md5: 6f8a85940bdb60b344ea3747f7cf47c4
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0017:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0017
+  hashes:
+    binhash: 793d58a1f2025bac8c296655ffaea8f0
+    md5: 3480394ccb0703029ba4dfe88ba64a13
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0018:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0018
+  hashes:
+    binhash: ed2ebf0ba933a1cff86cb8f9bacbcfbf
+    md5: bb40dfbb9f71588dc9d0eaea5e43ea43
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0019:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0019
+  hashes:
+    binhash: 8da2d78cf57d6ca5362a8c1cd85c040c
+    md5: f6505ee9fd74c06ab16ac112736e5dd4
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0020:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0020
+  hashes:
+    binhash: 4c51a46e99664c9dfbb08f6921149a42
+    md5: fc7a9190a9795a40605b224813579437
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0021:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0021
+  hashes:
+    binhash: 97a76ee04e3c50827493c525cca1651d
+    md5: dcd96c239743fd474e6ca717fed0db36
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0022:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0022
+  hashes:
+    binhash: 72ec449cbd9fac0432685394844d908d
+    md5: fe02b351d7505feb893368eac0b81fe6
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0023:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0023
+  hashes:
+    binhash: 40c1ac4651e75dd51e118787366909d5
+    md5: c1f9c46fa9f6a18717db042e389c1512
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0024:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0024
+  hashes:
+    binhash: b0a072e2f91d34eb5aa2ef363c2fe685
+    md5: 82a09b9f40215bff7b2fb4c871d53d90
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0025:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0025
+  hashes:
+    binhash: c332584ca636942e1bbe9b9cda7054b9
+    md5: a79634de853ea3b8498e33feab122a35
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0026:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0026
+  hashes:
+    binhash: 72b5f37749da64a976e80c65384ff8f3
+    md5: 2902d0801e6a80a9fa868ccad92b5c31
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0027:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0027
+  hashes:
+    binhash: b31682da8aad899ccba5102dcefeeae6
+    md5: b0411561e58a9456d3eef58b99a265a9
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0028:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0028
+  hashes:
+    binhash: 2e64e7615ced127484849e0c5171e2fa
+    md5: 188ca2e310f868040b2ceb779ac36fb8
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0029:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0029
+  hashes:
+    binhash: 324b3a3e33a01907329957929b6344e1
+    md5: da7ba9d7c67b44f6eb9d7050eaf2f353
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0030:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0030
+  hashes:
+    binhash: 903b62ea258995863fd15fd823ddd042
+    md5: b02b9d40ab842f5c9f30bf211e93f2af
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0031:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0031
+  hashes:
+    binhash: 62dfa1f867e996d52b568412a905d5d7
+    md5: 9f797213e7e69db2fe0887f6a732837f
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0032:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0032
+  hashes:
+    binhash: 73eddc7f72e2e332ee483ee99e1343c3
+    md5: 426e6015c7598b375e18996f57783fa9
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0033:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0033
+  hashes:
+    binhash: 22b4533d5261446299dbb8e2ef29e026
+    md5: 4120e5407b92eaa50681dd83b95be513
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0034:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0034
+  hashes:
+    binhash: 6e869c0de46155f9bb2f34384b57960b
+    md5: 637b6e5bcb14045bcf66274acda565ac
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0035:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0035
+  hashes:
+    binhash: 558ea9ecb3c1bacd21dd79711c717dab
+    md5: 90d3b45b5e9eff72bf0fcf94289d21e0
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0037:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0037
+  hashes:
+    binhash: 4bde38e8e3bd2f35cedc15e70ea4bfcd
+    md5: 7dd7d237fdebb68a82395f4b79fa8364
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0038:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0038
+  hashes:
+    binhash: b46b375a579cece3eed57c6124b0bed3
+    md5: 572dd24c7ab4d50f700ddedb905a228d
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0039:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0039
+  hashes:
+    binhash: 5bc69149da4ddbb2151f9cfb1d2bf742
+    md5: 0c259cd6797c11899d2573597480faac
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0040:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0040
+  hashes:
+    binhash: aae5431a725374ede0f175125b4df2b4
+    md5: 6c3a468526d3de88fcdff6c9e767c050
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0041:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0041
+  hashes:
+    binhash: 6550e983a67dc756ba2fc0c314c29f0d
+    md5: 106c7bf61e84cbce41a2497336d6eb8d
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0042:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0042
+  hashes:
+    binhash: f4b78bb74ba15b4dba24c63ba0c1b8f3
+    md5: 07cbfaf217effa500a2a7e2978800f35
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0043:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0043
+  hashes:
+    binhash: 71ff5f6747f4e2a975160083436474d8
+    md5: 5e93efd1bf44efd2e0595fe850a43b60
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0044:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0044
+  hashes:
+    binhash: c0108cfeecb0ac02b37a9be059b166fb
+    md5: 8543489bfe3edbbce6152a441c22a96d
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0045:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0045
+  hashes:
+    binhash: 09b6b3fcda9917ed94917f7f44dbe76f
+    md5: 9bfe06530655a2027bc8f3c07f335e3f
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0046:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0046
+  hashes:
+    binhash: 89de8425dc0e49fa268ed68c4354ddff
+    md5: 89006eb21b81802626b12ce7c20a3650
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0047:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0047
+  hashes:
+    binhash: 1efb7593cf3979b0a93617ddac58760e
+    md5: 796cba1c5ea8ce74a51fed0ab484cdc6
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0048:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0048
+  hashes:
+    binhash: b29623cbbd9a6db7816244d8c1182555
+    md5: badf159caac2fa251264ff0dc45e81f2
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0050:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0050
+  hashes:
+    binhash: 7ba6709893fbfc37badefb138fce1e26
+    md5: 64f96d1c580020bd0450dfc17f942986
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0051:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0051
+  hashes:
+    binhash: 760cbe72d36477201464ddd8cc841b91
+    md5: a31133ed77d0345ead690b6c57f3f726
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0052:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0052
+  hashes:
+    binhash: e474bd8b176a829e4115f36bea8c7651
+    md5: c34bde48b6b41feafa38d94626d0a1ea
+work/access-om3.mom6.r.1959-01-01-00000_7.nc.0053:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/access-om3.mom6.r.1959-01-01-00000_7.nc.0053
+  hashes:
+    binhash: 575ea3497db85862557a64a4cd62b6fa
+    md5: 7af7f1465f234ef125a36cabf4346714
+work/ocean_wombatlite_airsea_flux.res.nc.0000:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0000
+  hashes:
+    binhash: 852eda871c10a30bc2d27bd5d6252bc5
+    md5: 6cfa0c4108cb6db9dc241d40ceac436e
+work/ocean_wombatlite_airsea_flux.res.nc.0001:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0001
+  hashes:
+    binhash: 6832d838be6f5d4cd65834929de9689b
+    md5: 3750078e2af280fb0986fab49a70ad74
+work/ocean_wombatlite_airsea_flux.res.nc.0002:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0002
+  hashes:
+    binhash: 9575e061fda245e9f3baf007bf639c9b
+    md5: c7431c693b1be4a6d681737c78373b3e
+work/ocean_wombatlite_airsea_flux.res.nc.0003:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0003
+  hashes:
+    binhash: e5a3cf4c271bc7ca4d2fe899b284f288
+    md5: 3fd4bb5fe24a46082bfab659a4051060
+work/ocean_wombatlite_airsea_flux.res.nc.0004:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0004
+  hashes:
+    binhash: 32ab7cd356815e64e6372f7bca38bedb
+    md5: 5fc1b3b23c04884f68ecaabb89659450
+work/ocean_wombatlite_airsea_flux.res.nc.0005:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0005
+  hashes:
+    binhash: dea3f21cd5c34be686946d1b90946055
+    md5: 9cf60825e3c51af18a060c50551dcf4b
+work/ocean_wombatlite_airsea_flux.res.nc.0006:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0006
+  hashes:
+    binhash: a644f4293a01612444adc03c0c2ed190
+    md5: be1418c1a233bd850928094983056b2d
+work/ocean_wombatlite_airsea_flux.res.nc.0007:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0007
+  hashes:
+    binhash: 517b2d43d89093b626d1ded319e3fafd
+    md5: 8b09e2f59521ee695ad43908efe31f75
+work/ocean_wombatlite_airsea_flux.res.nc.0008:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0008
+  hashes:
+    binhash: e24ca237d7107c396e2dbd7571013fb8
+    md5: abd035f3b0d0ca06cc317820e12018a2
+work/ocean_wombatlite_airsea_flux.res.nc.0009:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0009
+  hashes:
+    binhash: de8bec223ca8e17a9f9d43d7b1188280
+    md5: a9e3a0b0cee37e3a715062527572dae0
+work/ocean_wombatlite_airsea_flux.res.nc.0010:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0010
+  hashes:
+    binhash: fd58fd4ec9af7dae718c83a224838a55
+    md5: ea9a775ddfc5991a07b3175bcb3ac363
+work/ocean_wombatlite_airsea_flux.res.nc.0011:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0011
+  hashes:
+    binhash: 7e62aa4bbec25d0857df5561381dcc2e
+    md5: 66f5e374f260e6fcfa7787673369b088
+work/ocean_wombatlite_airsea_flux.res.nc.0012:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0012
+  hashes:
+    binhash: 8c73baa1cce1ed33f4562c0cb3bd60fc
+    md5: bd3981766067f0c6a36c082510c9ac4a
+work/ocean_wombatlite_airsea_flux.res.nc.0013:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0013
+  hashes:
+    binhash: b3b742095b7cdca9090f43b52dfafa5e
+    md5: 3f4192a2c6ab6fb253a6bf4b1e94a024
+work/ocean_wombatlite_airsea_flux.res.nc.0014:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0014
+  hashes:
+    binhash: f5daaa136481d0b728b5852dd89d76ec
+    md5: fb9e3b8c0eeef6ed3e26c96b8dfaad79
+work/ocean_wombatlite_airsea_flux.res.nc.0015:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0015
+  hashes:
+    binhash: 599cdf0692b653bbce9b04d3a193cf0b
+    md5: d525b3bbf6163c344a54b9b25df8ee8e
+work/ocean_wombatlite_airsea_flux.res.nc.0016:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0016
+  hashes:
+    binhash: a6a2d32fc235f1133cd8683a94b30d36
+    md5: 5d4e9fe9a98bc59dba59f0cccd216248
+work/ocean_wombatlite_airsea_flux.res.nc.0017:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0017
+  hashes:
+    binhash: 359972efa0d65dcfa7633a2df7e0242a
+    md5: 29a127269f8ce87079851d7b4c188f93
+work/ocean_wombatlite_airsea_flux.res.nc.0018:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0018
+  hashes:
+    binhash: 1707693905b1fae92685dcd023d21f96
+    md5: 04a20dc1580a409529040e9436631512
+work/ocean_wombatlite_airsea_flux.res.nc.0019:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0019
+  hashes:
+    binhash: 0983c4ef8456c720a41d0d07858453aa
+    md5: c11c1d7ccd319d45439cc0abcc9a49a3
+work/ocean_wombatlite_airsea_flux.res.nc.0020:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0020
+  hashes:
+    binhash: b76add210fce9cd2209c352e119a0796
+    md5: 22b2514e4975fcd6a403f096ab1a9817
+work/ocean_wombatlite_airsea_flux.res.nc.0021:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0021
+  hashes:
+    binhash: 3076f1d589b825ff0cc82ed14c95af31
+    md5: 3be687c862ed95a069114d188e60b076
+work/ocean_wombatlite_airsea_flux.res.nc.0022:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0022
+  hashes:
+    binhash: b95e2e585e409d201d146e097c469f5a
+    md5: fd56b7409efb48d4078a23e4be492951
+work/ocean_wombatlite_airsea_flux.res.nc.0023:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0023
+  hashes:
+    binhash: c7196c4e788b0d649ee0936518abedd1
+    md5: 29cb6fd14123de135b2f6b6bd678fdff
+work/ocean_wombatlite_airsea_flux.res.nc.0024:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0024
+  hashes:
+    binhash: e402cd395897167c5bd166916bedc11e
+    md5: 9fc3e6ecd4e0492c88eb040790da9820
+work/ocean_wombatlite_airsea_flux.res.nc.0025:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0025
+  hashes:
+    binhash: 5285eff1cf8cb6ad0c09a180f84f93fa
+    md5: 8f568ce086a9a2062c7eaeb3b13c8eba
+work/ocean_wombatlite_airsea_flux.res.nc.0026:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0026
+  hashes:
+    binhash: d35d6019e8af8380079eb799a7b3f57f
+    md5: 15fd8694c1f561b07c051a9eba62b025
+work/ocean_wombatlite_airsea_flux.res.nc.0027:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0027
+  hashes:
+    binhash: af34c83c55d74c89eddb5b70f905160d
+    md5: 890e8429d3d944da3215871e96bcefe8
+work/ocean_wombatlite_airsea_flux.res.nc.0028:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0028
+  hashes:
+    binhash: 7feacc2ac9aea64db54cd0383e48edfa
+    md5: 826ffa43a5e31228133e1cd023f222fe
+work/ocean_wombatlite_airsea_flux.res.nc.0029:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0029
+  hashes:
+    binhash: c132d3e229f119af3e48a398f75bc253
+    md5: c076f0181da14cfd1f5cb047dedf2554
+work/ocean_wombatlite_airsea_flux.res.nc.0030:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0030
+  hashes:
+    binhash: 112542270b2b585446f3fbefdb585d35
+    md5: 0d75cfa7788f457730232f446203bf09
+work/ocean_wombatlite_airsea_flux.res.nc.0031:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0031
+  hashes:
+    binhash: 23ddc60f854a876f656712609a7fb999
+    md5: 92527b7bafbdaf8295e90c30a6e2a2ab
+work/ocean_wombatlite_airsea_flux.res.nc.0032:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0032
+  hashes:
+    binhash: 0eaaf2b921fd2d0e0b51993a9eab3a08
+    md5: b74e06ef6d791a1f08ec943d166d9a19
+work/ocean_wombatlite_airsea_flux.res.nc.0033:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0033
+  hashes:
+    binhash: bd4f3085486b5c1240c5d9c04104d844
+    md5: 25cc615cbbabf1057245b150ba24547e
+work/ocean_wombatlite_airsea_flux.res.nc.0034:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0034
+  hashes:
+    binhash: e38396dd351dc4437c4259364ed1f517
+    md5: 3b1ffd6cda921bfe0e7c184f4f81cd12
+work/ocean_wombatlite_airsea_flux.res.nc.0035:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0035
+  hashes:
+    binhash: 4e1e41bec1ff5ac164d25a2f8b0f1804
+    md5: 0d8b01f9395f2d9c187488d7e2eed4e2
+work/ocean_wombatlite_airsea_flux.res.nc.0037:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0037
+  hashes:
+    binhash: 6564a0f2dcd301e4e47cee155b226868
+    md5: 05febd86eca0846d6bea5b3facbbe350
+work/ocean_wombatlite_airsea_flux.res.nc.0038:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0038
+  hashes:
+    binhash: fb2688aad657da90cfd4ec70db4de154
+    md5: fc28a6345ed3925aac49b1bd7f9d3509
+work/ocean_wombatlite_airsea_flux.res.nc.0039:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0039
+  hashes:
+    binhash: a1fdf537b51eec21114eb675e346df40
+    md5: ee0a6e22aa373a4e1fce6f6479df6f18
+work/ocean_wombatlite_airsea_flux.res.nc.0040:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0040
+  hashes:
+    binhash: 286efc5fffdebae3a38f55b63bce038b
+    md5: 13228d8500e6e763f1f5b34efbf7b983
+work/ocean_wombatlite_airsea_flux.res.nc.0041:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0041
+  hashes:
+    binhash: 939b45e2532e8d60da3a3021e1775eeb
+    md5: eb740fee784bb24b2daa0a3bca39d57c
+work/ocean_wombatlite_airsea_flux.res.nc.0042:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0042
+  hashes:
+    binhash: 98d48db870db1eadaeccab097eefa338
+    md5: 02357dea6fe6c699c7739587fcf973c1
+work/ocean_wombatlite_airsea_flux.res.nc.0043:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0043
+  hashes:
+    binhash: 307541bf00052ff5170a0a9561f55601
+    md5: 3959a3e4d57dd648e1c6887be1dd3ba0
+work/ocean_wombatlite_airsea_flux.res.nc.0044:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0044
+  hashes:
+    binhash: 8a5dd589a31c4cf2e6d82b9e10f4df55
+    md5: 70d29358ec91bedd8d90cbc6ecbf5f46
+work/ocean_wombatlite_airsea_flux.res.nc.0045:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0045
+  hashes:
+    binhash: 53ad26f8c65f92f5c90f70217eea843c
+    md5: cc86ec72c8a0f91d4fe797f0a5927a05
+work/ocean_wombatlite_airsea_flux.res.nc.0046:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0046
+  hashes:
+    binhash: aff9584a57369d51545c2d6e563ee791
+    md5: 864b0f0b01f1023ab50bccceb33f2522
+work/ocean_wombatlite_airsea_flux.res.nc.0047:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0047
+  hashes:
+    binhash: 3d4f0a3c039a1fd6ac9defaf5d6af3e4
+    md5: 2a7aac2293c8167452b3848ff6686710
+work/ocean_wombatlite_airsea_flux.res.nc.0048:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0048
+  hashes:
+    binhash: adf7586a77b6f6eb8c76ae1f4637c776
+    md5: 30427d8391b4cfc7d3ba96044200ee9f
+work/ocean_wombatlite_airsea_flux.res.nc.0050:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0050
+  hashes:
+    binhash: 7997ec31de430ece549b4884c91b107d
+    md5: 82b0fa31c84ff9c37a232d442c221790
+work/ocean_wombatlite_airsea_flux.res.nc.0051:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0051
+  hashes:
+    binhash: a76e1760d0f75a8c9c02afb7b1957d0e
+    md5: e06ba8c2683e04cf0141d279f534aa80
+work/ocean_wombatlite_airsea_flux.res.nc.0052:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0052
+  hashes:
+    binhash: e55931c75f375a6c4510d692b0e04d1b
+    md5: f73abbc2c2c1790074506b0491fa54e9
+work/ocean_wombatlite_airsea_flux.res.nc.0053:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/ocean_wombatlite_airsea_flux.res.nc.0053
+  hashes:
+    binhash: 4127e03566ef5ae647532fac8b5a4c7e
+    md5: d7038c16391e4f79a0cd7cc0052b7d26
+work/restart_metadata.yaml:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/restart_metadata.yaml
+  hashes:
+    binhash: 5ec0cfa8d00e45ce04fdb699a1dc5faa
+    md5: 725841b263bc32d683dee3fdb096bb2c
+work/rpointer.atm:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/rpointer.atm
+  hashes:
+    binhash: 6dd020de88680bda4059c28e91602e8f
+    md5: 0a2ae7bb9c0bdb93bd185201c27982da
+work/rpointer.cpl:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/rpointer.cpl
+  hashes:
+    binhash: 3bc40ee21fabfc5db78b1bccc0accbb6
+    md5: fd6451156afa160af51a137538e90d25
+work/rpointer.ice:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/rpointer.ice
+  hashes:
+    binhash: 31ec2ba2112301b13bebf7835d917270
+    md5: 6ceece26acb16450445d37a0faedd0a6
+work/rpointer.ocn:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/rpointer.ocn
+  hashes:
+    binhash: faca00eb5c6d41cec19d4470a4f99fd0
+    md5: 85d78ffd11ee2d2537f48fe0eed18a9c
+work/rpointer.rof:
+  fullpath: /scratch/tm70/ds0092/access-om3/archive/MC_25km_jra_iaf+wombatlite-test5.1-HYCOM1-86e0d96f/restart000/rpointer.rof
+  hashes:
+    binhash: 5639436e0164855872a294ca84d61cc2
+    md5: 2325c0531137653e4e138ac64399453b
