@@ -4086,6 +4086,11 @@ work/INPUT/grid_spec.nc:
   hashes:
     binhash: 6229f4160b5d9b9406b9585d110e7477
     md5: 709268cd891e6f0e827f6de0249f1a3d
+work/INPUT/hycom1_75_800m.nc:
+  fullpath: /g/data/tm70/ds0092/model/config/MOM6-examples/ice_ocean_SIS2/Baltic_OM5_025/INPUT/hycom1_75_800m.nc
+  hashes:
+    binhash: 0262d0f2361746cf749b530ffb3fb885
+    md5: 023b23f6b55e6f3b3de6778e608d0d3d
 work/INPUT/kmt.nc:
   fullpath: /g/data/tm70/aek156/make_om3_topo/kmt.nc
   hashes:
