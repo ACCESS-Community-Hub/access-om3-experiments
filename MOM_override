@@ -1,2 +1,3 @@
 ! NOTE: User made changes to this file override the settings in MOM_input
 !       This provides a clear record of how your configuration differs from the standard
+MIN_SALINITY = 0.01              ! crash fix: keep SSS > 0 (Yenisei Gulf freezes at S=0)
