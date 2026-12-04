@@ -1,0 +1,63 @@
+#!/usr/bin/env bash
+# payu `init` userscript for MC_8km_jra_iaf-test2: ramp the MOM6 baroclinic
+# time step with the payu run counter, as in MC_8km_jra_ryf-test2.
+#
+# For run N it sets
+#   - DT in MOM_input and the coupling interval (first "@<s>" line) in
+#     nuopc.runseq to the same value. CICE has no dt in ice_in, so it follows
+#     the coupling interval. MOM6 cannot step past a coupling interval, so DT
+#     only helps if the "@" interval changes with it. Both files are copied
+#     into work/ at setup, after this script runs, so they apply to run N.
+#   - stop_n and restart_n (= stop_n, restart_option = nmonths, as in test2/
+#     test3) in nuopc.runconfig for run N+1. payu reads nuopc.runconfig in
+#     init_models(), BEFORE this script runs, so an edit here only affects
+#     the next run. So the "Run N" runlog commit shows run N+1's stop_n.
+#
+#   run  0-1 : DT 400 @400, 1 month   (cold start at 400: watch truncations)
+#   run  2-5 : DT 400 @400, 2 months
+#   run  6+  : DT 600 @600, 3 months
+#   Run 0 stop_n/restart_n (1) is preset in the committed nuopc.runconfig.
+#
+# DT stays a divisor of DT_TRACER_ADVECT = 1200 s and DT_THERM = 3600 s.
+# Safe to run several times per run: it only sets values from the schedule.
+set -euo pipefail
+
+cd "$(dirname "$(readlink -f "$0")")"
+
+run=${PAYU_CURRENT_RUN:-}
+if [[ -z "$run" ]]; then
+    # payu sets this for userscripts; if not, count archived outputs
+    run=$(ls -d archive/output[0-9]* 2>/dev/null | wc -l)
+fi
+
+dt_for()   { local n=$1; if (( n <= 5 )); then echo 400; else echo 600; fi; }
+nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 5 )); then echo 2; else echo 3; fi; }
+
+dt=$(dt_for "$run")
+nmon_next=$(nmon_for $((run + 1)))
+
+cur_dt=$(awk '$1=="DT" && $2=="=" {print $3; exit}' MOM_input)
+cur_cpl=$(awk '/^@[0-9]+$/ {print substr($0,2); exit}' nuopc.runseq)
+cur_n=$(awk '$1=="stop_n" && $2=="=" {print $3; exit}' nuopc.runconfig)
+
+# all DT values are 5 characters wide ("400.0"), so the column alignment is kept
+sed -i -E "s/^DT = [0-9.]+( +!)/DT = ${dt}.0\1/" MOM_input
+sed -i -E "0,/^@[0-9]+$/s//@${dt}/" nuopc.runseq
+sed -i -E "s/^( +stop_n = )[0-9]+$/\1${nmon_next}/" nuopc.runconfig
+# keep restart_n = stop_n (monthly units), as test2 and test3 did
+sed -i -E "s/^( +restart_n = )-?[0-9]+$/\1${nmon_next}/; s/^( +restart_option = )[a-z]+$/\1nmonths/" nuopc.runconfig
+
+new_dt=$(awk '$1=="DT" && $2=="=" {print $3; exit}' MOM_input)
+new_cpl=$(awk '/^@[0-9]+$/ {print substr($0,2); exit}' nuopc.runseq)
+new_n=$(awk '$1=="stop_n" && $2=="=" {print $3; exit}' nuopc.runconfig)
+new_rn=$(awk '$1=="restart_n" && $2=="=" {print $3; exit}' nuopc.runconfig)
+new_ro=$(awk '$1=="restart_option" && $2=="=" {print $3; exit}' nuopc.runconfig)
+if [[ "$new_dt" != "${dt}.0" || "$new_cpl" != "$dt" || "$new_n" != "$nmon_next" || "$new_rn" != "$nmon_next" || "$new_ro" != "nmonths" ]]; then
+    echo "dt_ramp.sh: failed to set DT=${dt} @${dt} stop_n(next)=${nmon_next}" \
+         "(have DT=$new_dt @$new_cpl stop_n=$new_n)" >&2
+    exit 1
+fi
+
+msg="$(date '+%F %T') run=$run DT ${cur_dt}->${new_dt} @${cur_cpl}->@${new_cpl} stop_n(for run $((run + 1))) ${cur_n}->${new_n} restart_n=${new_rn} ${new_ro}"
+echo "dt_ramp.sh: $msg"
+echo "$msg" >> dt_ramp.log
