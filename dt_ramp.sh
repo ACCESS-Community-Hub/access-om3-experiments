@@ -14,11 +14,15 @@
 #     the next run. So the "Run N" runlog commit shows run N+1's stop_n.
 #
 #   run  0-1 : DT 400 @400, 1 month   (cold start at 400: watch truncations)
-#   run  2-5 : DT 400 @400, 2 months
-#   run  6+  : DT 600 @600, 3 months
+#   run  2   : DT 400 @400, 2 months
+#   run  3+  : DT 900 @900, 4 months (2026-12-05: user chose to try DT 900;
+#              DT_TRACER_ADVECT 1200 then acts as 900 s, the largest multiple
+#              of the coupling interval <= 1200; DT_THERM 3600 = 4 x 900).
+#              Run 3 stop_n/restart_n (4) set by hand in nuopc.runconfig,
+#              since run 2 had already written 2 for it.
 #   Run 0 stop_n/restart_n (1) is preset in the committed nuopc.runconfig.
 #
-# DT stays a divisor of DT_TRACER_ADVECT = 1200 s and DT_THERM = 3600 s.
+# DT divides DT_THERM = 3600 s. At DT 900 the actual tracer advection step is 900 s.
 # Safe to run several times per run: it only sets values from the schedule.
 set -euo pipefail
 
@@ -30,8 +34,8 @@ if [[ -z "$run" ]]; then
     run=$(ls -d archive/output[0-9]* 2>/dev/null | wc -l)
 fi
 
-dt_for()   { local n=$1; if (( n <= 5 )); then echo 400; else echo 600; fi; }
-nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 5 )); then echo 2; else echo 3; fi; }
+dt_for()   { local n=$1; if (( n <= 2 )); then echo 400; else echo 900; fi; }
+nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 2 )); then echo 2; else echo 4; fi; }
 
 dt=$(dt_for "$run")
 nmon_next=$(nmon_for $((run + 1)))
