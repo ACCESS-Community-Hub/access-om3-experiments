@@ -20,6 +20,10 @@
 #              of the coupling interval <= 1200; DT_THERM 3600 = 4 x 900).
 #              Run 3 stop_n/restart_n (4) set by hand in nuopc.runconfig,
 #              since run 2 had already written 2 for it.
+#   run  8+  : DT 720 @720, 4 months, ndtd 3 (2026-12-06: user chose DT 720 after
+#              20 months at DT 900 gave CFL truncations, max CFL 0.59, at shallow
+#              Arctic straits; at 720 those events peak near 0.475. Tracer advection
+#              step becomes 720 s; DT_THERM 3600 = 5 x 720).
 #   Run 0 stop_n/restart_n (1) is preset in the committed nuopc.runconfig.
 #
 # DT divides DT_THERM = 3600 s. At DT 900 the actual tracer advection step is 900 s.
@@ -34,7 +38,7 @@ if [[ -z "$run" ]]; then
     run=$(ls -d archive/output[0-9]* 2>/dev/null | wc -l)
 fi
 
-dt_for()   { local n=$1; if (( n <= 2 )); then echo 400; else echo 900; fi; }
+dt_for()   { local n=$1; if (( n <= 2 )); then echo 400; elif (( n <= 7 )); then echo 900; else echo 720; fi; }
 nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 2 )); then echo 2; else echo 4; fi; }
 
 dt=$(dt_for "$run")
