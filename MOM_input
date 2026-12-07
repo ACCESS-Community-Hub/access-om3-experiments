@@ -212,6 +212,9 @@ PARALLEL_RESTARTFILES = True    !   [Boolean] default = False
                                 ! If true, the IO layout is used to group processors that write to the same
                                 ! restart file or each processor writes its own (numbered) restart file. If
                                 ! false, a single restart file is generated combining output from all PEs.
+RESTART_CHECKSUMS_REQUIRED = False ! 1910 only: restart033 was collated with mppnccombine-fast after the run; shared u/v
+                                ! faces differ only in the sign of zero, so the stored checksum differs by the sign bit
+                                ! (configs #1874, #1369, #2000). Revert after 1910.
 
 ! === module MOM_tracer_flow_control ===
 USE_IDEAL_AGE_TRACER = True     !   [Boolean] default = False
