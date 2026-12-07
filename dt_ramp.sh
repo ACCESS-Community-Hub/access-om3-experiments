@@ -24,6 +24,9 @@
 #              20 months at DT 900 gave CFL truncations, max CFL 0.59, at shallow
 #              Arctic straits; at 720 those events peak near 0.475. Tracer advection
 #              step becomes 720 s; DT_THERM 3600 = 5 x 720).
+#   run  9+  : DT 720 @720, 3 months (2026-12-07: run 8, 121 days, used 4:50 of the
+#              5:00 walltime cap; 3-month runs leave margin until the faster MPI 5
+#              build arrives). Run 9 stop_n/restart_n (3) set by hand in nuopc.runconfig.
 #   Run 0 stop_n/restart_n (1) is preset in the committed nuopc.runconfig.
 #
 # DT divides DT_THERM = 3600 s. At DT 900 the actual tracer advection step is 900 s.
@@ -39,7 +42,7 @@ if [[ -z "$run" ]]; then
 fi
 
 dt_for()   { local n=$1; if (( n <= 2 )); then echo 400; elif (( n <= 7 )); then echo 900; else echo 720; fi; }
-nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 2 )); then echo 2; else echo 4; fi; }
+nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 2 )); then echo 2; elif (( n <= 8 )); then echo 4; else echo 3; fi; }
 
 dt=$(dt_for "$run")
 nmon_next=$(nmon_for $((run + 1)))
