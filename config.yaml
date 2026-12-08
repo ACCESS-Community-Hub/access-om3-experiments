@@ -63,6 +63,7 @@ mpi:
   - --mca mpi_yield_when_idle true
 
 collate:
+  project: tm70   # collates off g40 bonus (g40 cap 8424 cpus = one 8km run)
   restart: true
   mpi: true
   walltime: 4:00:00
