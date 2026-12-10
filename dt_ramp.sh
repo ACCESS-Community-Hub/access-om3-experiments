@@ -15,8 +15,17 @@
 #
 #   run  0-1 : DT 400 @400, ndtd 2, 1 month   (cold start: watch truncations)
 #   run  2   : DT 400 @400, ndtd 2, 2 months  (-> 4 months at DT 400)
-#   run  3+  : DT 720 @720, ndtd 3, 3 months  (test2: 3:20-3:40 walltime per run)
+#   run  3+  : was DT 720 @720, ndtd 3, 3 months. 2026-12-11: run 3 (first at DT 720)
+#              blew up ~12 Jun 1958 (SSH ~1e52 in the open ACC, 42-47E 54S), so the
+#              user chose to stay at DT 400 @400, ndtd 2. At DT 400 a model day takes
+#              ~3.1 min (+12 min per run), so 3 months (~4.9 h) is too close to the 5 h
+#              cap: 2-month runs instead. Run 3 stop_n/restart_n (2) set by hand.
 #   Run 0 stop_n/restart_n (1) is preset in the committed nuopc.runconfig.
+#
+# Only acts in the model job itself (PBS job name = config.yaml jobname). payu's
+# collate/postscript jobs also run this script, with the previous run number, and
+# on 2026-12-11 01:58 run 2's one reset DT to 400 in the control dir 7 s after
+# run 3 had set it to 720.
 #
 # DT divides DT_THERM = 3600 s. With TRADV_SPANS_COUPLING the actual tracer
 # advection step is the largest multiple of the coupling interval <= 1200 s
@@ -26,15 +35,21 @@ set -euo pipefail
 
 cd "$(dirname "$(readlink -f "$0")")"
 
+model_job=$(awk '$1=="jobname:" {print $2; exit}' config.yaml)
+if [[ -n "${PBS_JOBNAME:-}" && "${PBS_JOBNAME}" != "$model_job" ]]; then
+    echo "dt_ramp.sh: not the model job (PBS_JOBNAME=${PBS_JOBNAME}), nothing to do"
+    exit 0
+fi
+
 run=${PAYU_CURRENT_RUN:-}
 if [[ -z "$run" ]]; then
     # payu sets this for userscripts; if not, count archived outputs
     run=$(ls -d archive/output[0-9]* 2>/dev/null | wc -l)
 fi
 
-dt_for()   { local n=$1; if (( n <= 2 )); then echo 400; else echo 720; fi; }
-ndtd_for() { local n=$1; if (( n <= 2 )); then echo 2;   else echo 3;   fi; }
-nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 2 )); then echo 2; else echo 3; fi; }
+dt_for()   { echo 400; }
+ndtd_for() { echo 2; }
+nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; else echo 2; fi; }
 
 dt=$(dt_for "$run")
 ndtd=$(ndtd_for "$run")
