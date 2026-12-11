@@ -20,6 +20,9 @@
 #              user chose to stay at DT 400 @400, ndtd 2. At DT 400 a model day takes
 #              ~3.1 min (+12 min per run), so 3 months (~4.9 h) is too close to the 5 h
 #              cap: 2-month runs instead. Run 3 stop_n/restart_n (2) set by hand.
+#   run  5+  : 2026-12-11 user: try DT 600 @600, ndtd 3 (ice dyn step 200 s, as at
+#              DT 400), 3-month runs (~3.9 h est.). If it blows up: payu sweep and
+#              resume from the last restart at DT 400. Run 5 stop_n/restart_n (3) set by hand.
 #   Run 0 stop_n/restart_n (1) is preset in the committed nuopc.runconfig.
 #
 # Only acts in the model job itself (PBS job name = config.yaml jobname). payu's
@@ -47,9 +50,9 @@ if [[ -z "$run" ]]; then
     run=$(ls -d archive/output[0-9]* 2>/dev/null | wc -l)
 fi
 
-dt_for()   { echo 400; }
-ndtd_for() { echo 2; }
-nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; else echo 2; fi; }
+dt_for()   { local n=$1; if (( n <= 4 )); then echo 400; else echo 600; fi; }
+ndtd_for() { local n=$1; if (( n <= 4 )); then echo 2;   else echo 3;   fi; }
+nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 4 )); then echo 2; else echo 3; fi; }
 
 dt=$(dt_for "$run")
 ndtd=$(ndtd_for "$run")
