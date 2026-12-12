@@ -28,6 +28,11 @@
 #              5:00 walltime cap; 3-month runs leave margin until the faster MPI 5
 #              build arrives). Run 9 stop_n/restart_n (3) set by hand in nuopc.runconfig.
 #   Run 0 stop_n/restart_n (1) is preset in the committed nuopc.runconfig.
+#   run 33   : CICE ndtd 4 (2026-12-13: first run 33 crashed on 1966-06-24 with a CICE
+#              thermo energy conservation abort at the Ob Gulf mouth, 73.1N 72.7E;
+#              rerun from restart032 with a different ice dynamics substep to change
+#              the trajectory). All other runs from 8 on: ndtd 3. ice_in is set here
+#              for run N; if payu reads ice_in before this script, it lags one run.
 #
 # DT divides DT_THERM = 3600 s. At DT 900 the actual tracer advection step is 900 s.
 # Safe to run several times per run: it only sets values from the schedule.
@@ -44,7 +49,11 @@ fi
 dt_for()   { local n=$1; if (( n <= 2 )); then echo 400; elif (( n <= 7 )); then echo 900; else echo 720; fi; }
 nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 2 )); then echo 2; elif (( n <= 8 )); then echo 4; else echo 3; fi; }
 
+ndtd_for() { local n=$1; if (( n == 33 )); then echo 4; else echo 3; fi; }
+
 dt=$(dt_for "$run")
+ndtd=$(ndtd_for "$run")
+cur_ndtd=$(awk '$1=="ndtd" && $2=="=" {print $3; exit}' ice_in)
 nmon_next=$(nmon_for $((run + 1)))
 
 cur_dt=$(awk '$1=="DT" && $2=="=" {print $3; exit}' MOM_input)
@@ -57,6 +66,12 @@ sed -i -E "0,/^@[0-9]+$/s//@${dt}/" nuopc.runseq
 sed -i -E "s/^( +stop_n = )[0-9]+$/\1${nmon_next}/" nuopc.runconfig
 # keep restart_n = stop_n (monthly units), as test2 and test3 did
 sed -i -E "s/^( +restart_n = )-?[0-9]+$/\1${nmon_next}/; s/^( +restart_option = )[a-z]+$/\1nmonths/" nuopc.runconfig
+sed -i -E "s/^( +ndtd = )[0-9]+$/\1${ndtd}/" ice_in
+new_ndtd=$(awk '$1=="ndtd" && $2=="=" {print $3; exit}' ice_in)
+if [[ "$new_ndtd" != "$ndtd" ]]; then
+    echo "dt_ramp.sh: failed to set ice_in ndtd=${ndtd} (have $new_ndtd)" >&2
+    exit 1
+fi
 
 new_dt=$(awk '$1=="DT" && $2=="=" {print $3; exit}' MOM_input)
 new_cpl=$(awk '/^@[0-9]+$/ {print substr($0,2); exit}' nuopc.runseq)
@@ -69,6 +84,6 @@ if [[ "$new_dt" != "${dt}.0" || "$new_cpl" != "$dt" || "$new_n" != "$nmon_next" 
     exit 1
 fi
 
-msg="$(date '+%F %T') run=$run DT ${cur_dt}->${new_dt} @${cur_cpl}->@${new_cpl} stop_n(for run $((run + 1))) ${cur_n}->${new_n} restart_n=${new_rn} ${new_ro}"
+msg="$(date '+%F %T') run=$run DT ${cur_dt}->${new_dt} @${cur_cpl}->@${new_cpl} stop_n(for run $((run + 1))) ${cur_n}->${new_n} restart_n=${new_rn} ${new_ro} ndtd ${cur_ndtd}->${new_ndtd}"
 echo "dt_ramp.sh: $msg"
 echo "$msg" >> dt_ramp.log
