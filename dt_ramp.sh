@@ -33,6 +33,10 @@
 #              rerun from restart032 with a different ice dynamics substep to change
 #              the trajectory). All other runs from 8 on: ndtd 3. ice_in is set here
 #              for run N; if payu reads ice_in before this script, it lags one run.
+#   run 38   : DT 600 @600 (2026-12-14: first run 38 stopped on 1967-09-20 with MOM6
+#              MAXTRUNC, 975 truncations at Fury & Hecla Strait 82.69W 69.72N, CFL 0.5;
+#              rerun from restart037 at DT 600 for this run only, DT 720 again from run 39).
+#              DT_TRACER_ADVECT is 1200 s at DT 600; DT_THERM 3600 = 6 x 600.
 #
 # DT divides DT_THERM = 3600 s. At DT 900 the actual tracer advection step is 900 s.
 # Safe to run several times per run: it only sets values from the schedule.
@@ -46,7 +50,7 @@ if [[ -z "$run" ]]; then
     run=$(ls -d archive/output[0-9]* 2>/dev/null | wc -l)
 fi
 
-dt_for()   { local n=$1; if (( n <= 2 )); then echo 400; elif (( n <= 7 )); then echo 900; else echo 720; fi; }
+dt_for()   { local n=$1; if (( n <= 2 )); then echo 400; elif (( n <= 7 )); then echo 900; elif (( n == 38 )); then echo 600; else echo 720; fi; }
 nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 2 )); then echo 2; elif (( n <= 8 )); then echo 4; else echo 3; fi; }
 
 ndtd_for() { local n=$1; if (( n == 33 )); then echo 4; else echo 3; fi; }
