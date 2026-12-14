@@ -32,6 +32,10 @@
 #              u ~4.1 m/s, under sea ice). User: rerun run 11 at DT 300 @300, ndtd 2 (ice dyn
 #              150 s) to get past the event, then back to DT 400 from run 12. A 2-month run
 #              at DT 300 is est. ~4.2 h (cap 5 h).
+#   run 13+  : 2026-12-15: run 13 (Jan-Feb 1960) at DT 400 stopped on 11 Jan 1960 (MAXTRUNC: 1359
+#              truncations in one day at ~163.4E 56.06N off east Kamchatka, full depth, u ~6.6 m/s).
+#              Second DT 400 event in 4 months, so the user chose DT 300 @300, ndtd 2 (as GFDL) for
+#              all remaining runs (13-24, to Dec 1961), 2-month runs (~4.1 h each). Charged to x77.
 #   Run 0 stop_n/restart_n (1) is preset in the committed nuopc.runconfig.
 #
 # Only acts in the model job itself (PBS job name = config.yaml jobname). payu's
@@ -59,7 +63,7 @@ if [[ -z "$run" ]]; then
     run=$(ls -d archive/output[0-9]* 2>/dev/null | wc -l)
 fi
 
-dt_for()   { if (( $1 == 11 )); then echo 300; else echo 400; fi; }
+dt_for()   { if (( $1 == 11 || $1 >= 13 )); then echo 300; else echo 400; fi; }
 ndtd_for() { echo 2; }
 nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; else echo 2; fi; }
 
