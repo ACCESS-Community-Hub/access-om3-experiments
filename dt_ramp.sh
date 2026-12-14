@@ -27,6 +27,11 @@
 #              point on the Belize coast, 87.6W 17.3N, D 10 m, SSH -11 m; truncations only
 #              there, from 2 Sep). Back to DT 400 @400, ndtd 2, 2-month runs from run 5 on.
 #              Run 5 stop_n/restart_n (2) set by hand.
+#   run 11   : 2026-12-14: run 11 (Sep-Oct 1959) at DT 400 stopped on 9 Sep 1959 (MAXTRUNC 1000:
+#              1413 truncations in one day at 1.5W 69.85S, Fimbul Ice Shelf front, top 2 layers,
+#              u ~4.1 m/s, under sea ice). User: rerun run 11 at DT 300 @300, ndtd 2 (ice dyn
+#              150 s) to get past the event, then back to DT 400 from run 12. A 2-month run
+#              at DT 300 is est. ~4.2 h (cap 5 h).
 #   Run 0 stop_n/restart_n (1) is preset in the committed nuopc.runconfig.
 #
 # Only acts in the model job itself (PBS job name = config.yaml jobname). payu's
@@ -54,7 +59,7 @@ if [[ -z "$run" ]]; then
     run=$(ls -d archive/output[0-9]* 2>/dev/null | wc -l)
 fi
 
-dt_for()   { echo 400; }
+dt_for()   { if (( $1 == 11 )); then echo 300; else echo 400; fi; }
 ndtd_for() { echo 2; }
 nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; else echo 2; fi; }
 
