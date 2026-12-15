@@ -50,6 +50,16 @@ if [[ -z "$run" ]]; then
     run=$(ls -d archive/output[0-9]* 2>/dev/null | wc -l)
 fi
 
+# Year-end stop (user, 2026-12-15): no model run may still be going after 2026-12-31.
+# Runs are capped at 5 h walltime, so refuse to START a run after 31 Dec 19:00 AEDT.
+# Explicit +1100 offset so a container without tzdata cannot shift the cutoff.
+cutoff=$(date -d '2026-12-31 19:00 +1100' +%s)
+if (( $(date +%s) > cutoff )); then
+    echo "dt_ramp.sh: past 2026-12-31 19:00 AEDT: not starting run $run (year-end stop); chain ends here" >&2
+    echo "$(date '+%F %T') run=$run REFUSED: year-end stop" >> dt_ramp.log
+    exit 1
+fi
+
 dt_for()   { local n=$1; if (( n <= 2 )); then echo 400; elif (( n <= 7 )); then echo 900; elif (( n == 38 )); then echo 600; else echo 720; fi; }
 nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 2 )); then echo 2; elif (( n <= 8 )); then echo 4; else echo 3; fi; }
 
