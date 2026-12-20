@@ -37,6 +37,9 @@
 #              MAXTRUNC, 975 truncations at Fury & Hecla Strait 82.69W 69.72N, CFL 0.5;
 #              rerun from restart037 at DT 600 for this run only, DT 720 again from run 39).
 #              DT_TRACER_ADVECT is 1200 s at DT 600; DT_THERM 3600 = 6 x 600.
+#   run 61   : DT 600 @600 (2026-12-21: first run 61 crashed on 1973-06-05 with a CICE
+#              thermo energy conservation abort (cat 1 near-vanished) in Ungava Bay,
+#              58.8N 69.5W, like run 33; rerun from restart060 at DT 600 for this run only).
 #
 # DT divides DT_THERM = 3600 s. At DT 900 the actual tracer advection step is 900 s.
 # Safe to run several times per run: it only sets values from the schedule.
@@ -60,7 +63,7 @@ if (( $(date +%s) > cutoff )); then
     exit 1
 fi
 
-dt_for()   { local n=$1; if (( n <= 2 )); then echo 400; elif (( n <= 7 )); then echo 900; elif (( n == 38 )); then echo 600; else echo 720; fi; }
+dt_for()   { local n=$1; if (( n <= 2 )); then echo 400; elif (( n <= 7 )); then echo 900; elif (( n == 38 || n == 61 )); then echo 600; else echo 720; fi; }
 nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 2 )); then echo 2; elif (( n <= 8 )); then echo 4; else echo 3; fi; }
 
 ndtd_for() { local n=$1; if (( n == 33 )); then echo 4; else echo 3; fi; }
