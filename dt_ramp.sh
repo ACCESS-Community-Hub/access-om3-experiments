@@ -59,6 +59,16 @@ if [[ -n "${PBS_JOBNAME:-}" && "${PBS_JOBNAME}" != "$model_job" ]]; then
     exit 0
 fi
 
+# 2026-12-22 user: keep the chain going on tm70 until the end of 2026 Q4, 31 Dec 23:00 AEDT.
+# A model job must not start unless it can finish by then (2-month run ~3.3 h at DT 400,
+# ~4.1 h at DT 300; allow 4 h). Failing here, at payu setup, stops the chain before mpirun.
+cutoff=$(date -d '2026-12-31 23:00 +1100' +%s)
+if [[ "${PBS_JOBNAME:-}" == "$model_job" ]] && (( $(date +%s) + 4*3600 > cutoff )); then
+    echo "dt_ramp.sh: $(date '+%F %T') too close to the 2026-12-31 23:00 AEDT cutoff: stopping the chain" >&2
+    echo "$(date '+%F %T') cutoff reached: chain stopped before run ${PAYU_CURRENT_RUN:-?}" >> dt_ramp.log
+    exit 1
+fi
+
 run=${PAYU_CURRENT_RUN:-}
 if [[ -z "$run" ]]; then
     # payu sets this for userscripts; if not, count archived outputs
