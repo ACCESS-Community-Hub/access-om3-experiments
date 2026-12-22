@@ -38,6 +38,10 @@
 #              all remaining runs (13-24, to Dec 1961), 2-month runs (~4.1 h each). Charged to x77.
 #              Later the same day the user preferred DT 400 on x77: run 13 stays at DT 300 (DT 400
 #              from the same restart repeats the 11 Jan 1960 event), DT 400 @400 again from run 14.
+#   run 20+  : 2026-12-22: from run 18 on the prerelease build access-om3/pr310-1 (OpenMPI 5.0.8) runs
+#              ~2.5 min/model day at DT 400 (old build ~3.0), so 3-month runs (~4.0-4.3 h) fit the 5 h cap.
+#              User: 3-month runs from run 20 (Mar 1961). Run 20 stop_n/restart_n (3) set by hand.
+#              A DT 300 fallback run would NOT fit in 3 months (~5.1 h): give such a run 2 months.
 #   Run 0 stop_n/restart_n (1) is preset in the committed nuopc.runconfig.
 #
 # Only acts in the model job itself (PBS job name = config.yaml jobname). payu's
@@ -61,9 +65,9 @@ fi
 
 # 2026-12-22 user: keep the chain going on tm70 until the end of 2026 Q4, 31 Dec 23:00 AEDT.
 # A model job must not start unless it can finish by then (2-month run ~3.3 h at DT 400,
-# ~4.1 h at DT 300; allow 4 h). Failing here, at payu setup, stops the chain before mpirun.
+# ~4.1 h at DT 300; 3-month runs from run 20 ~4.0-4.3 h on pr310-1: allow 4.5 h). Failing here, at payu setup, stops the chain before mpirun.
 cutoff=$(date -d '2026-12-31 23:00 +1100' +%s)
-if [[ "${PBS_JOBNAME:-}" == "$model_job" ]] && (( $(date +%s) + 4*3600 > cutoff )); then
+if [[ "${PBS_JOBNAME:-}" == "$model_job" ]] && (( $(date +%s) + 4*3600 + 1800 > cutoff )); then
     echo "dt_ramp.sh: $(date '+%F %T') too close to the 2026-12-31 23:00 AEDT cutoff: stopping the chain" >&2
     echo "$(date '+%F %T') cutoff reached: chain stopped before run ${PAYU_CURRENT_RUN:-?}" >> dt_ramp.log
     exit 1
@@ -77,7 +81,7 @@ fi
 
 dt_for()   { if (( $1 == 11 || $1 == 13 )); then echo 300; else echo 400; fi; }
 ndtd_for() { echo 2; }
-nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; else echo 2; fi; }
+nmon_for() { local n=$1; if (( n <= 1 )); then echo 1; elif (( n <= 19 )); then echo 2; else echo 3; fi; }
 
 dt=$(dt_for "$run")
 ndtd=$(ndtd_for "$run")
